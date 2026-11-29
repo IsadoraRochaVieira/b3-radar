@@ -1,23 +1,38 @@
 {
-  "coletado_em": "28/11/2026 08:18",
+  "coletado_em": "28/11/2026 23:19",
   "total": 30,
-  "urgentes": 0,
+  "urgentes": 1,
   "destaque": {
-    "titulo": "Novo ministro da Fazenda: como a escolha impacta dólar e inflação",
-    "descricao": "Entenda a relação entre anúncios de nomes para a economia, oscilações no mercado financeiro e os reflexos diretos no bolso do consumidor",
-    "link": "https://www.correiobraziliense.com.br/euestudante/trabalho-e-formacao/2026/11/7545667-novo-ministro-da-fazenda-como-a-escolha-impacta-dolar-e-inflacao.html",
+    "titulo": "Dólar tem maior queda semanal em relação ao real desde a crise de 2008",
+    "descricao": "Bolsa registrou o melhor desempenho desde o primeiro turno das eleições presidenciais",
+    "link": "https://www.correiobraziliense.com.br/economia/2026/11/7545954-dolar-tem-maior-queda-semanal-em-relacao-ao-real-desde-a-crise-de-2008.html",
     "fonte": "Correio Braziliense Economia",
     "categoria": "Brasília / DF",
     "cor": "#ff4466",
-    "urgencia": "media",
-    "score_relevancia": 6,
-    "pub_date": "Fri, 27 Nov 2026 15:54:00 -0300",
+    "urgencia": "alta",
+    "score_relevancia": 3,
+    "pub_date": "Sat, 28 Nov 2026 09:25:00 -0300",
     "setores": [
       "Câmbio / Exportadores",
       "Todos os ativos"
     ]
   },
   "noticias": [
+    {
+      "titulo": "Dólar tem maior queda semanal em relação ao real desde a crise de 2008",
+      "descricao": "Bolsa registrou o melhor desempenho desde o primeiro turno das eleições presidenciais",
+      "link": "https://www.correiobraziliense.com.br/economia/2026/11/7545954-dolar-tem-maior-queda-semanal-em-relacao-ao-real-desde-a-crise-de-2008.html",
+      "fonte": "Correio Braziliense Economia",
+      "categoria": "Brasília / DF",
+      "cor": "#ff4466",
+      "urgencia": "alta",
+      "score_relevancia": 3,
+      "pub_date": "Sat, 28 Nov 2026 09:25:00 -0300",
+      "setores": [
+        "Câmbio / Exportadores",
+        "Todos os ativos"
+      ]
+    },
     {
       "titulo": "Novo ministro da Fazenda: como a escolha impacta dólar e inflação",
       "descricao": "Entenda a relação entre anúncios de nomes para a economia, oscilações no mercado financeiro e os reflexos diretos no bolso do consumidor",
@@ -49,60 +64,18 @@
       ]
     },
     {
-      "titulo": "Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco",
-      "descricao": "O ministro da Fazenda, Dario Durigan, nega que razão para a alta de recuperações judiciais seja somente as taxas de juros EPA-Shutterstock Luiz Carlos Trabuco, presidente do conselho do Bradesco, aceitou o convite do presidente da República, Luiz Inácio Lula da Silva (PT), para ser o novo ministro da Fazenda em 2027. O atual chefe da pasta, Dario Durigan — que permaneceu 8 meses no cargo — deixa a",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/27/durigan-deixa-agenda-fiscal-para-2027.ghtml",
+      "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+      "descricao": "Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco Edilson Rodrigues/Agência Senado O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º). O encontro ocorrerá no almoço anual da Federação Brasileira de Bancos (Febraban) em São Paulo. Neste sábado (28), o presidente Luiz Inácio",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
       "fonte": "G1 Economia",
       "categoria": "Economia",
       "cor": "#009c3b",
       "urgencia": "media",
-      "score_relevancia": 5,
-      "pub_date": "Fri, 27 Nov 2026 18:50:34 -0000",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
-      ]
-    },
-    {
-      "titulo": "Fios clandestinos terão prazo para ser regularizados; entenda regras aprovadas pelo Congresso sobre compartilhamento de postes",
-      "descricao": "O Congresso Nacional concluiu neste mês a análise de um projeto de lei que redefine as regras para o compartilhamento dos postes. A proposta estabelece novas normas de fiscalização, cria mecanismos para regularizar instalações clandestinas e busca dar mais previsibilidade às disputas pelo uso dessa infraestrutura. Segundo a Associação Brasileira de Distribuidores de Energia Elétrica (Abradee), o B",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/28/fios-clandestinos-terao-prazo-para-ser-regularizados-entenda-regras-aprovadas-pelo-congresso-sobre-compartilhamento-de-postes.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "media",
-      "score_relevancia": 5,
-      "pub_date": "Sat, 28 Nov 2026 03:00:00 -0000",
-      "setores": [
-        "Energia Elétrica (ELET3, CPFE3, CMIG4, EQTL3)"
-      ]
-    },
-    {
-      "titulo": "Dino suspende tramitação de emendas de Flávio Bolsonaro para 2027 e pede ao Senado explicações sobre atuação do senador",
-      "descricao": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou a suspensão da tramitação de emendas do senador Flávio Bolsonaro (PL-RJ) para o orçamento de 2027. O ministro também pediu ao Senado Federal para esclarecer as condições em que o senador, derrotado no segundo turno da eleição presidencial para o presidente Luiz Inácio Lula da Silva (PT), exerce o mandato. \"Bem como [o Senado apr",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/dino-suspende-tramitacao-de-emendas-de-flavio-bolsonaro-para-2027-ministro-pediu-que-senado-explique-atuacao-do-senador-de-fora-do-pais.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "media",
       "score_relevancia": 4,
-      "pub_date": "Fri, 27 Nov 2026 19:27:37 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Trabuco na Fazenda: veja outros banqueiros que estiveram à frente do Ministério da Fazenda",
-      "descricao": "Trabuco na Fazenda: veja outros banqueiros que estiveram à frente do Ministério da Fazenda Reprodução O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou na quinta-feira (26) que Luiz Carlos Trabuco, presidente do conselho de administração do Bradesco, assumirá o Ministério da Fazenda em 2027. Aos 75 anos, Trabuco é considerado um dos executivos do mercado financeiro mais próximos de L",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/27/trabuco-na-fazenda-veja-outros-banqueiros-que-estiveram-a-frente-do-ministerio-da-fazenda.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "media",
-      "score_relevancia": 4,
-      "pub_date": "Fri, 27 Nov 2026 14:48:59 -0000",
+      "pub_date": "Sat, 28 Nov 2026 22:05:17 -0000",
       "setores": [
         "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
-        "Todos os ativos"
+        "Saúde (HAPV3, RDOR3, FLRY3)"
       ]
     },
     {
@@ -121,6 +94,20 @@
       ]
     },
     {
+      "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
+      "descricao": "Saiba como a indicação de Trabuco para o Ministério da Fazenda foi recebida na política O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco e escolhido para o Ministério da Fazenda, é \"um top\" que vai ajudá-lo a mudar o patamar de desenvolvimento do país. Em live realizada com estudantes universitários, Lula ",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 3,
+      "pub_date": "Sat, 28 Nov 2026 15:58:04 -0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
+      ]
+    },
+    {
       "titulo": "'Carne dopada': por que Macron implica tanto com o agro brasileiro?",
       "descricao": "Imagem do presidente da França, Emmanuel Macron, durante uma reunião com representantes do setor agrícola francês no Palácio do Eliseu, em 25 de novembro d e2026. Reprodução Repercutiu nesta semana uma declaração do presidente da França, Emmanuel Macron, de que a carne brasileira é “dopada”, o que provocou reações do governo brasileiro e de entidades do agronegócio. A fala ocorreu em meio a protes",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/carne-dopada-por-que-macron-implica-tanto-com-o-agro-brasileiro.ghtml",
@@ -133,22 +120,6 @@
       "setores": [
         "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)",
         "Frigoríficos (JBSS3, MRFG3, BEEF3)"
-      ]
-    },
-    {
-      "titulo": "Lula defende ajuste fiscal e diz que para 'país crescer, não se pode gastar dinheiro à toa'",
-      "descricao": "Lula defende ajuste fiscal e diz que para 'país crescer, não se pode gastar dinheiro à toa O presidente Luiz Inácio Lula da Silva (PT) defendeu, nesta sexta-feira (27), as mudanças econômicas que o governo pretende fazer, e afirmou que, para a economia crescer, \"será necessário fazer alguns ajustes\". Ao citar investimentos nas áreas de saúde e educação, e o plano de investir em economia digital no",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/27/lula-defende-ajuste-fiscal-e-diz-que-para-pais-crescer-nao-se-pode-gastar-dinheiro-a-toa.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "media",
-      "score_relevancia": 3,
-      "pub_date": "Fri, 27 Nov 2026 15:30:47 -0000",
-      "setores": [
-        "Saúde (HAPV3, RDOR3, FLRY3)",
-        "Telecom (VIVT3, TIMS3)",
-        "Educação (COGN3, YDUQ3)"
       ]
     },
     {
@@ -211,104 +182,33 @@
       ]
     },
     {
-      "titulo": "Alckmin e Durigan desejam sucesso a Trabuco após indicação à Fazenda",
-      "descricao": "Vice-presidente e atual ministro da Fazenda se manifestaram sobre a decisão de Lula de convidar o presidente do conselho do Bradesco para comandar a equipe econômica a partir de 2027",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/11/7545271-alckmin-e-durigan-desejam-sucesso-a-trabuco-apos-indicacao-a-fazenda.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "media",
-      "score_relevancia": 3,
-      "pub_date": "Thu, 26 Nov 2026 22:40:10 -0300",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
-      ]
-    },
-    {
-      "titulo": "'Sereno', Trabuco é 'capaz de reduzir a tensão' com mercado, diz Lara Resende; veja a reação de outros economistas à escolha na Fazenda",
-      "descricao": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta é vista com bons olhos pelo mercado",
-      "link": "https://www.correiobraziliense.com.br/mundo/2026/11/7545259-sereno-trabuco-e-capaz-de-reduzir-a-tensao-com-mercado-diz-lara-resende-veja-a-reacao-de-outros-economistas-a-escolha-na-fazenda.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "media",
-      "score_relevancia": 3,
-      "pub_date": "Thu, 26 Nov 2026 21:56:00 -0300",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
-      ]
-    },
-    {
-      "titulo": "Novas tarifas dos EUA, dividendos da Petrobras e Nvidia; veja os destaques da semana",
-      "descricao": "Entre os destaques estão o retorno de Jensen Huang à Nvidia, os impasses da COP31 e os papéis em foco na Black Friday The post Novas tarifas dos EUA, dividendos da Petrobras e Nvidia; veja os destaques da semana appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/onde-investir/novas-tarifas-dos-eua-dividendos-da-petrobras-e-nvidia-veja-os-destaques-da-semana/",
+      "titulo": "Petróleo: por que o Brent se diferencia do preço do WTI?",
+      "descricao": "No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio The post Petróleo: por que o Brent se diferencia do preço do WTI? appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/",
       "fonte": "Infomoney",
       "categoria": "Mercado",
       "cor": "#4488ff",
       "urgencia": "baixa",
       "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 10:46:00 +0000",
+      "pub_date": "Sat, 28 Nov 2026 21:22:32 +0000",
       "setores": [
         "Petróleo & Gás (PETR4, PRIO3, RECV3)",
-        "Energia Elétrica (ELET3, CPFE3, CMIG4, EQTL3)"
-      ]
-    },
-    {
-      "titulo": "Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda",
-      "descricao": "Após forte rali dos ativos brasileiros, analistas afirmam que o desafio agora é transformar a confiança gerada pelo novo ministro em ajustes fiscais e reformas concretas The post Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/lula-i-ou-dilma-ii-mercado-ve-ecos-dos-dois-momentos-na-chegada-de-trabuco-a-fazenda/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 09:00:00 +0000",
-      "setores": [
-        "Saúde (HAPV3, RDOR3, FLRY3)"
-      ]
-    },
-    {
-      "titulo": "“Juros futuros são expectativas”: o que esperar das taxas depois do efeito Trabuco",
-      "descricao": "Prefixados do Tesouro recuam cerca de 1,5 ponto na semana e DIs voltam ao nível de antes do primeiro turno, mas analistas condicionam a continuidade do alívio ao tamanho do ajuste fiscal The post &#8220;Juros futuros são expectativas&#8221;: o que esperar das taxas depois do efeito Trabuco appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/onde-investir/juros-futuros-sao-expectativas-o-que-esperar-das-taxas-depois-do-efeito-trabuco/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 08:00:00 +0000",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
-      ]
-    },
-    {
-      "titulo": "Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda?",
-      "descricao": "Indicação trouxe alívio aos mercados, mas, segundo especialistas, credibilidade dependerá de apoio político, controle dos gastos e medidas para conter a dívida e a inflação The post Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda? appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/economia/quais-os-desafios-que-luiz-trabuco-tera-de-enfrentar-na-fazenda/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 08:00:00 +0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas",
-      "descricao": "Do impacto das taxas de juros mais altas para os bancos, passando pelos investimentos em IA e por ações dos setores de defesa, farmacêutico e de energia, revista lista suas apostas para o ano que vem The post Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/business/global/fortune-lista-as-5-tendencias-que-definirao-2027-e-diz-como-investir-nelas/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 08:00:00 +0000",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
-        "Energia Elétrica (ELET3, CPFE3, CMIG4, EQTL3)",
+        "Saúde (HAPV3, RDOR3, FLRY3)",
         "Telecom (VIVT3, TIMS3)"
+      ]
+    },
+    {
+      "titulo": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+      "descricao": "Irã exibe arsenal militar em exposição em Teerã A moeda do Irã atingiu uma mínima recorde neste sábado (28), aproximando-se da marca de 3 milhões de riais por dólar. A desvalorização ocorre em meio ao avanço da inflação e ao endurecimento das sanções impostas pelos Estados Unidos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O dólar era negociado a cerca de 2,990 milhões de riais, a",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 2,
+      "pub_date": "Sat, 28 Nov 2026 17:46:23 -0000",
+      "setores": [
+        "Câmbio / Exportadores"
       ]
     },
     {
@@ -326,43 +226,15 @@
       ]
     },
     {
-      "titulo": "Meirelles defende que Trabuco anuncie medidas de ajuste fiscal logo no início da gestão",
-      "descricao": "Meirelles fala sobre resistência dentro do governo: Não se deixar abalar O ex-ministro da Fazenda Henrique Meirelles defendeu, em entrevista ao Estúdio i, da GloboNews, que o futuro ministro da pasta, Luiz Carlos Trabuco, anuncie as principais medidas de ajuste fiscal logo no início de sua gestão. Meirelles disse que adiar decisões para evitar atritos com outros setores do governo pode aumentar a ",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/27/meirelles-defende-que-trabuco-anuncie-ajuste-fiscal-no-inicio-da-gestao-e-enfrente-eventual-resistencia-de-aliados.ghtml",
-      "fonte": "G1 Economia",
-      "categoria": "Economia",
+      "titulo": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+      "descricao": "O presidente Luiz Inácio Lula da Silva comentou, neste sábado (28), o convite feito ao banqueiro Luiz Carlos Trabuco para assumir o ministério da Fazenda no seu próximo mandato, que começa dia 5 de janeiro. O presidente afirmou que confia no trabalho de Trabuco e que não convidaria alguém para atuar contra os pobres. Notícias relacionadas: Trabuco aceita convite de Lula para comandar a Fazenda, di",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
       "cor": "#009c3b",
       "urgencia": "baixa",
       "score_relevancia": 2,
-      "pub_date": "Fri, 27 Nov 2026 17:55:56 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Ministério da Segurança Pública não é inédito no Brasil; veja como era e o que especialistas esperam do novo órgão",
-      "descricao": "A promulgação da PEC da Segurança Pública, aprovada pelo Senado Federal, passo que abrirá caminho para o presidente Luiz Inácio Lula da Silva (PT) criar o Ministério da Segurança Pública, é aguardada para os próximos dias. Lula deve criar o novo ministério por meio de uma medida provisória (MP), mas ainda não anunciou quem vai chefiar a nova pasta. ⏮️ Um ministério exclusivo para a segurança públi",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministerio-da-seguranca-publica-nao-e-inedito-no-brasil-veja-como-era-e-o-que-especialistas-esperam-do-novo-orgao.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Sat, 28 Nov 2026 03:00:00 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Lula convida Camilo Santana para ser ministro da Casa Civil",
-      "descricao": "Lula e Camilo Santana Ricardo Stuckert /PR O presidente Luiz Inácio Lula da Silva (PT) convidou na noite desta quinta-feira (26) o senador Camilo Santana (PT-CE) para ser o ministro da Casa Civil a partir do próximo ano, no novo mandato. Segundo fontes do governo ouvidas pelo blog, Camilo aceitou o convite e pode ser anunciado entre esta sexta-feira (27) e o início da próxima semana. Ainda não há,",
-      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/27/lula-convida-camilo-santana-para-ser-ministro-da-casa-civil.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Fri, 27 Nov 2026 16:01:23 -0000",
+      "pub_date": "Sat, 28 Nov 2026 15:01:00 -0300",
       "setores": [
         "Mercado geral"
       ]
@@ -439,6 +311,91 @@
       ]
     },
     {
+      "titulo": "Bolsonaro segue em melhora clínica e passou a dieta cremosa, diz boletim médico",
+      "descricao": "Uma semana após ser internado, ex-presidente ainda não tem previsão de alta The post Bolsonaro segue em melhora clínica e passou a dieta cremosa, diz boletim médico appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/politica/bolsonaro-segue-em-melhora-clinica-e-passou-a-dieta-cremosa-diz-boletim-medico/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 23:37:57 +0000",
+      "setores": [
+        "Telecom (VIVT3, TIMS3)"
+      ]
+    },
+    {
+      "titulo": "Botafogo x Bahia: Onde assistir?",
+      "descricao": "Os times buscam melhorar suas classificações no campeonato The post Botafogo x Bahia: Onde assistir? appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/esportes/botafogo-bahia-onde-assistir-2/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 22:00:00 +0000",
+      "setores": [
+        "Telecom (VIVT3, TIMS3)"
+      ]
+    },
+    {
+      "titulo": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45%",
+      "descricao": "Segundo fato relevante da Kepler Weber publicado na sexta-feira, o fundo informou que já detém 16,75 milhões de ações ordinárias da empresa The post Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45% appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 20:29:00 +0000",
+      "setores": [
+        "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+      "descricao": "Black Friday: vale checar ofertas na IA? Ferramentas falham em quase metade dos testes Um dia depois da Black Friday, 36 dos 74 produtos monitorados pelo Guia de Compras do g1 seguem com descontos (48% do total), e outros 32 ficaram mais caros (43% do total). Somente seis itens mantiveram os preços da sexta (27). Para comparação, na Black Friday, 43 itens ficaram com preços abaixo da média calcula",
+      "link": "https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 15:19:34 -0000",
+      "setores": [
+        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
+      ]
+    },
+    {
+      "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
+      "descricao": "Gasolina combustível etanol diesel posto de combustíveis bomba Marcelo Camargo/Agência Brasil c O Ministério da Fazenda prorrogou a chamada subvenção ao diesel, ou seja, um tipo de subsídio, por mais 30 dias. A medida foi formalizada em uma portaria assinada pelo titular da pasta, ministro Dario Durigan, nesta sexta-feira (37). O texto mantém em R$ 2,12 a subvenção para garantir um preço de combus",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 12:40:37 -0000",
+      "setores": [
+        "Petróleo & Gás (PETR4, PRIO3, RECV3)",
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)"
+      ]
+    },
+    {
+      "titulo": "Tribunal barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas; Milei diz que disputa jurídica continua",
+      "descricao": "Ilhas Malvinas pertencem ao Reino Unido, mas é disputada pela Argentina. Países se envolveram em uma guerra pelo domínio territorial da região. Ricardo Mazalan / AP Photo/Ricardo Mazalan A tentativa da Argentina de bloquear temporariamente a exploração de petróleo nas águas próximas às Ilhas Malvinas, controladas pelo Reino Unido, foi rejeitada neste sábado (28) por um tribunal internacional que j",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 12:29:08 -0000",
+      "setores": [
+        "Petróleo & Gás (PETR4, PRIO3, RECV3)"
+      ]
+    },
+    {
       "titulo": "Peso de grupo que inclui arroz e feijão nos gastos com alimentação cai quase pela metade em duas décadas",
       "descricao": "Segundo o IBGE, o grupo que inclui arroz e feijão perdeu espaço nos gastos com comida em casa, enquanto a parcela dos alimentos preparados quase dobrou em duas décadas. Reprodução O grupo de alimentos que inclui arroz e feijão perdeu quase metade de sua participação nos gastos das famílias brasileiras com alimentação em casa em pouco mais de duas décadas. O peso desse grupo no orçamento caiu de 10",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/ibge-gastos-com-alimentacao.ghtml",
@@ -450,6 +407,50 @@
       "pub_date": "Sat, 28 Nov 2026 03:00:00 -0000",
       "setores": [
         "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
+      ]
+    },
+    {
+      "titulo": "Saúde pesa mais no consumo das famílias do Sudeste; educação tem maior fatia no Nordeste",
+      "descricao": "Contas para pagar. Reprodução/TV Globo A saúde ocupava uma fatia maior do consumo das famílias no Sudeste do que em qualquer outra região do país em 2024 e 2025, segundo dados da Pesquisa de Orçamentos Familiares (POF). De cada R$ 100 destinados a bens e serviços, R$ 13 iam para despesas como planos de saúde, remédios e consultas. Quando a conta era com educação, o Nordeste vinha à frente: R$ 10 d",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/saude-educacao-gastos-familias-sudeste-nordeste-ibge.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 28 Nov 2026 03:00:00 -0000",
+      "setores": [
+        "Varejo & Consumo (MGLU3, LREN3, ASAI3, ABEV3)",
+        "Saúde (HAPV3, RDOR3, FLRY3)",
+        "Educação (COGN3, YDUQ3)"
+      ]
+    },
+    {
+      "titulo": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
+      "descricao": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até a próxima segunda-feira (30). As campanhas oferecem condições de parcelamento e descontos, que variam conforme a empresa, e podem ajudar consumidor",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Fri, 27 Nov 2026 19:40:00 -0300",
+      "setores": [
+        "Energia Elétrica (ELET3, CPFE3, CMIG4, EQTL3)"
+      ]
+    },
+    {
+      "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
+      "descricao": "O mês de dezembro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo terceiro mês seguido . Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país. Notícias relacionadas: Aneel mantém bandeira tarifária verde em novembro. \"",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Fri, 27 Nov 2026 19:29:00 -0300",
+      "setores": [
+        "Energia Elétrica (ELET3, CPFE3, CMIG4, EQTL3)"
       ]
     }
   ]
