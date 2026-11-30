@@ -1,0 +1,130 @@
+{
+  "data": "30/11/2026",
+  "data_iso": "2026-11-30",
+  "dia_semana": "Segunda-feira",
+  "turno": "tarde",
+  "macro_resumo": "[Tarde (13:00)] Ibovespa 177.883 (+0.74%). Destaques: BRKM5, CBAV3, AMBP3. Semáforo: VERDE.",
+  "semaforo": "verde",
+  "sugestoes": [
+    {
+      "rank": 1,
+      "ticker": "BRKM5",
+      "acao": "OBSERVAR",
+      "preco": "1.97",
+      "entrada": "1.97",
+      "stop": "1.36",
+      "alvo": "2.27",
+      "rsi": 27.1,
+      "score": 40,
+      "porque": "RSI em 27.1 — zona neutra. Score 40/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 1.97."
+    },
+    {
+      "rank": 2,
+      "ticker": "CBAV3",
+      "acao": "OBSERVAR",
+      "preco": "11.38",
+      "entrada": "11.38",
+      "stop": "11.18",
+      "alvo": "13.09",
+      "rsi": 55.5,
+      "score": 40,
+      "porque": "RSI em 55.5 — zona neutra. Score 40/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 11.38."
+    },
+    {
+      "rank": 3,
+      "ticker": "AMBP3",
+      "acao": "OBSERVAR",
+      "preco": "0.11",
+      "entrada": "0.11",
+      "stop": "0.1",
+      "alvo": "0.13",
+      "rsi": 26.9,
+      "score": 40,
+      "porque": "RSI em 26.9 — zona neutra. Score 40/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 0.11."
+    },
+    {
+      "rank": 4,
+      "ticker": "OBTC3",
+      "acao": "OBSERVAR",
+      "preco": "5.5",
+      "entrada": "5.5",
+      "stop": "4.86",
+      "alvo": "6.32",
+      "rsi": 30.2,
+      "score": 40,
+      "porque": "RSI em 30.2 — zona neutra. Score 40/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 5.5."
+    },
+    {
+      "rank": 5,
+      "ticker": "MILS3",
+      "acao": "OBSERVAR",
+      "preco": "16.51",
+      "entrada": "16.51",
+      "stop": "16.11",
+      "alvo": "18.99",
+      "rsi": 62.4,
+      "score": 40,
+      "porque": "RSI em 62.4 — zona neutra. Score 40/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 16.51."
+    },
+    {
+      "rank": 6,
+      "ticker": "CXSE3",
+      "acao": "NEUTRO",
+      "preco": "20.42",
+      "entrada": "20.42",
+      "stop": "19.19",
+      "alvo": "23.48",
+      "rsi": 46.1,
+      "score": 35,
+      "porque": "Score 35/100 em zona neutra. RSI 46.1. Sem gatilho técnico definido — aguardar próximo relatório para reavaliação."
+    },
+    {
+      "rank": 7,
+      "ticker": "KEPL3",
+      "acao": "NEUTRO",
+      "preco": "7.62",
+      "entrada": "7.62",
+      "stop": "6.9",
+      "alvo": "8.76",
+      "rsi": 65.0,
+      "score": 35,
+      "porque": "Score 35/100 em zona neutra. RSI 65.0. Sem gatilho técnico definido — aguardar próximo relatório para reavaliação."
+    },
+    {
+      "rank": 8,
+      "ticker": "BRAV3",
+      "acao": "NEUTRO",
+      "preco": "13.15",
+      "entrada": "13.15",
+      "stop": "11.7",
+      "alvo": "15.12",
+      "rsi": 33.8,
+      "score": 35,
+      "porque": "Score 35/100 em zona neutra. RSI 33.8. Sem gatilho técnico definido — aguardar próximo relatório para reavaliação."
+    },
+    {
+      "rank": 9,
+      "ticker": "FESA4",
+      "acao": "NEUTRO",
+      "preco": "5.17",
+      "entrada": "5.17",
+      "stop": "4.7",
+      "alvo": "5.95",
+      "rsi": 43.6,
+      "score": 35,
+      "porque": "Score 35/100 em zona neutra. RSI 43.6. Sem gatilho técnico definido — aguardar próximo relatório para reavaliação."
+    },
+    {
+      "rank": 10,
+      "ticker": "SBSP3",
+      "acao": "NEUTRO",
+      "preco": "30.23",
+      "entrada": "30.23",
+      "stop": "28.05",
+      "alvo": "34.76",
+      "rsi": 65.0,
+      "score": 30,
+      "porque": "Score 30/100 em zona neutra. RSI 65.0. Sem gatilho técnico definido — aguardar próximo relatório para reavaliação."
+    }
+  ]
+}
