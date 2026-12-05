@@ -1,0 +1,130 @@
+{
+  "data": "05/12/2026",
+  "data_iso": "2026-12-05",
+  "dia_semana": "Sábado",
+  "turno": "tarde",
+  "macro_resumo": "[Tarde (13:00)] Ibovespa 170.285 (-0.24%). Destaques: ALPA4, CXSE3, POMO3. Semáforo: VERDE.",
+  "semaforo": "verde",
+  "sugestoes": [
+    {
+      "rank": 1,
+      "ticker": "ALPA4",
+      "acao": "COMPRAR",
+      "preco": "11.51",
+      "entrada": "11.51",
+      "stop": "10.2",
+      "alvo": "13.24",
+      "rsi": 32.3,
+      "score": 65,
+      "porque": "Análise técnica aponta reversão com RSI 32.3 e score de 65 pontos. Entrada em R$ 11.51 com alvo R$ 13.24."
+    },
+    {
+      "rank": 2,
+      "ticker": "CXSE3",
+      "acao": "OBSERVAR",
+      "preco": "18.76",
+      "entrada": "18.76",
+      "stop": "17.52",
+      "alvo": "21.57",
+      "rsi": 32.5,
+      "score": 55,
+      "porque": "RSI em 32.5 — zona neutra. Score 55/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 18.76."
+    },
+    {
+      "rank": 3,
+      "ticker": "POMO3",
+      "acao": "OBSERVAR",
+      "preco": "3.01",
+      "entrada": "3.01",
+      "stop": "2.66",
+      "alvo": "3.46",
+      "rsi": 31.3,
+      "score": 55,
+      "porque": "RSI em 31.3 — zona neutra. Score 55/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 3.01."
+    },
+    {
+      "rank": 4,
+      "ticker": "VIVA3",
+      "acao": "OBSERVAR",
+      "preco": "15.3",
+      "entrada": "15.3",
+      "stop": "13.49",
+      "alvo": "17.59",
+      "rsi": 31.8,
+      "score": 55,
+      "porque": "RSI em 31.8 — zona neutra. Score 55/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 15.3."
+    },
+    {
+      "rank": 5,
+      "ticker": "OBTC3",
+      "acao": "OBSERVAR",
+      "preco": "4.69",
+      "entrada": "4.69",
+      "stop": "3.97",
+      "alvo": "5.39",
+      "rsi": 25.5,
+      "score": 50,
+      "porque": "RSI em 25.5 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 4.69."
+    },
+    {
+      "rank": 6,
+      "ticker": "RCSL4",
+      "acao": "OBSERVAR",
+      "preco": "0.51",
+      "entrada": "0.51",
+      "stop": "0.39",
+      "alvo": "0.59",
+      "rsi": 29.1,
+      "score": 50,
+      "porque": "RSI em 29.1 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 0.51."
+    },
+    {
+      "rank": 7,
+      "ticker": "POMO4",
+      "acao": "OBSERVAR",
+      "preco": "3.16",
+      "entrada": "3.16",
+      "stop": "2.77",
+      "alvo": "3.63",
+      "rsi": 31.2,
+      "score": 45,
+      "porque": "RSI em 31.2 — zona neutra. Score 45/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 3.16."
+    },
+    {
+      "rank": 8,
+      "ticker": "KLBN4",
+      "acao": "OBSERVAR",
+      "preco": "3.13",
+      "entrada": "3.13",
+      "stop": "2.94",
+      "alvo": "3.6",
+      "rsi": 29.2,
+      "score": 45,
+      "porque": "RSI em 29.2 — zona neutra. Score 45/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 3.13."
+    },
+    {
+      "rank": 9,
+      "ticker": "VULC3",
+      "acao": "OBSERVAR",
+      "preco": "10.03",
+      "entrada": "10.03",
+      "stop": "9.03",
+      "alvo": "11.53",
+      "rsi": 29.9,
+      "score": 45,
+      "porque": "RSI em 29.9 — zona neutra. Score 45/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 10.03."
+    },
+    {
+      "rank": 10,
+      "ticker": "KLBN3",
+      "acao": "OBSERVAR",
+      "preco": "3.19",
+      "entrada": "3.19",
+      "stop": "2.95",
+      "alvo": "3.67",
+      "rsi": 30.6,
+      "score": 45,
+      "porque": "RSI em 30.6 — zona neutra. Score 45/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 3.19."
+    }
+  ]
+}
