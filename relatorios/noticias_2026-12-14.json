@@ -1,34 +1,68 @@
 {
-  "coletado_em": "14/12/2026 08:35",
-  "total": 30,
-  "urgentes": 1,
+  "coletado_em": "14/12/2026 13:04",
+  "total": 26,
+  "urgentes": 0,
   "destaque": {
-    "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-    "descricao": "Presidente da Argentina, Javier Milei. Antonio Becerra Pegoraro/Reuters A pobreza e a indigência voltaram a crescer na Argentina porque a inflação acelerou sem que os salários conseguissem acompanhar o ritmo dos preços. O cenário piora para quem perde o emprego: todos os dias, em média, 32 empresas fecham as portas e 490 pessoas ficam sem trabalho formal, segundo dados do Ministério do Trabalho. A",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
-    "fonte": "G1 Economia",
-    "categoria": "Economia",
-    "cor": "#009c3b",
-    "urgencia": "alta",
-    "score_relevancia": 3,
-    "pub_date": "Sun, 13 Dec 2026 07:00:01 -0000",
+    "titulo": "Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa?",
+    "descricao": "Divergências sobre o impacto do pacote fiscal, aperto monetário global e queda das commodities pressionam a Bolsa; menor liquidez de dezembro pode intensificar oscilações das ações The post Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa? appeared first on InfoMoney .",
+    "link": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/",
+    "fonte": "Infomoney",
+    "categoria": "Mercado",
+    "cor": "#4488ff",
+    "urgencia": "media",
+    "score_relevancia": 7,
+    "pub_date": "Mon, 14 Dec 2026 16:00:00 +0000",
     "setores": [
-      "Varejo & Consumo (MGLU3, LREN3, ASAI3, ABEV3)"
+      "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+      "Todos os ativos"
     ]
   },
   "noticias": [
     {
-      "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-      "descricao": "Presidente da Argentina, Javier Milei. Antonio Becerra Pegoraro/Reuters A pobreza e a indigência voltaram a crescer na Argentina porque a inflação acelerou sem que os salários conseguissem acompanhar o ritmo dos preços. O cenário piora para quem perde o emprego: todos os dias, em média, 32 empresas fecham as portas e 490 pessoas ficam sem trabalho formal, segundo dados do Ministério do Trabalho. A",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
+      "titulo": "Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa?",
+      "descricao": "Divergências sobre o impacto do pacote fiscal, aperto monetário global e queda das commodities pressionam a Bolsa; menor liquidez de dezembro pode intensificar oscilações das ações The post Juros altos, fiscal, menor liquidez: por que fim de ano é turbulento para o Ibovespa? appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-juros-altos-fiscal-menor-liquidez-por-que-fim-de-ano-e-turbulento-para-indice/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
+      "urgencia": "media",
+      "score_relevancia": 7,
+      "pub_date": "Mon, 14 Dec 2026 16:00:00 +0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Todos os ativos"
+      ]
+    },
+    {
+      "titulo": "Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém",
+      "descricao": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026. As informações fazem parte do \"Boletim Focus\", divulgado nesta segunda-feira (14) pelo Banco Central (BC), com base em pesquisa realizada na última semana com mais de 100 instituições financeiras. Correção: na publicação desta reportagem, o g1 errou ao informar que a projeção do PIB para 2026 caiu. Na verdade, o índi",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
       "fonte": "G1 Economia",
       "categoria": "Economia",
       "cor": "#009c3b",
-      "urgencia": "alta",
-      "score_relevancia": 3,
-      "pub_date": "Sun, 13 Dec 2026 07:00:01 -0000",
+      "urgencia": "media",
+      "score_relevancia": 6,
+      "pub_date": "Mon, 14 Dec 2026 12:07:23 -0000",
       "setores": [
-        "Varejo & Consumo (MGLU3, LREN3, ASAI3, ABEV3)"
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Telecom (VIVT3, TIMS3)",
+        "Todos os ativos"
+      ]
+    },
+    {
+      "titulo": "Dólar opera em alta, com investidores de olho na cúpula do G20 e quadro fiscal brasileiro; Ibovespa cai",
+      "descricao": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país. O dólar opera em alta nesta segunda-feira (14), com avanço de 0,36",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 6,
+      "pub_date": "Mon, 14 Dec 2026 12:00:09 -0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Câmbio / Exportadores",
+        "Todos os ativos"
       ]
     },
     {
@@ -48,37 +82,6 @@
       ]
     },
     {
-      "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda",
-      "descricao": "Índices futuros dos EUA operam de forma mista The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "media",
-      "score_relevancia": 5,
-      "pub_date": "Mon, 14 Dec 2026 10:59:22 +0000",
-      "setores": [
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
-        "Telecom (VIVT3, TIMS3)",
-        "Câmbio / Exportadores"
-      ]
-    },
-    {
-      "titulo": "Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA",
-      "descricao": "Levantamento com 119 investidores aponta Ibovespa aos 181 mil pontos, caixa recorde nos fundos e menor disposição para comprar ações; Sabesp, Equatorial e Axia lideram preferências The post Investidores reduzem otimismo com Bolsa para 2027; veja ações favoritas, segundo BBA appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/investidores-reduzem-otimismo-com-bolsa-para-2027-veja-acoes-favoritas-segundo-bba/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
-      "urgencia": "media",
-      "score_relevancia": 4,
-      "pub_date": "Mon, 14 Dec 2026 11:24:22 +0000",
-      "setores": [
-        "Telecom (VIVT3, TIMS3)",
-        "Todos os ativos"
-      ]
-    },
-    {
       "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
       "descricao": "Donald Trump, Presidente dos EUA Kylie Cooper / REUTERS Enfraquecido em casa após perder o controle do Congresso nas eleições de meio de mandato, o presidente dos Estados Unidos, Donald Trump, recebe nesta segunda e terça-feira (14 e 15/12) em seu resort de golfe em Miami líderes mundiais para a cúpula do G20. O encontro dos governos que representam 85% do PIB global e dois terços da população mun",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
@@ -93,17 +96,19 @@
       ]
     },
     {
-      "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
-      "descricao": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo O Conselho Federal da Ordem dos Advogados do Brasil (OAB) entrou neste sábado (12) com uma ação no Supremo Tribunal Federal (STF) questionando trechos da emenda constitucional do ajuste fiscal, promulgada na sexta-feira (11). A entidade pede que o STF analise os trechos da emenda que alteram as regras para precatórios e ",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
+      "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+      "descricao": "A previsão do mercado financeiro para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), referência oficial da inflação no país, passou de 5,18% para 5,2% este ano. A estimativa está no Boletim Focus desta segunda-feira (14), pesquisa divulgada semanalmente pelo Banco Central (BC) com a expectativa de instituições financeiras para os principais indicadores econômicos. As tensões em torno do c",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
+      "cor": "#009c3b",
       "urgencia": "media",
       "score_relevancia": 4,
-      "pub_date": "Sun, 13 Dec 2026 01:19:27 -0000",
+      "pub_date": "Mon, 14 Dec 2026 12:05:00 -0300",
       "setores": [
-        "Mercado geral"
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Telecom (VIVT3, TIMS3)",
+        "Todos os ativos"
       ]
     },
     {
@@ -121,29 +126,29 @@
       ]
     },
     {
-      "titulo": "Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20%",
-      "descricao": "Estimativa para o IPCA de 2027 permanece em 5,32%, enquanto projeções para o PIB de 2027 e 2028 recuam The post Focus eleva projeção de inflação de 2026 pela quarta semana seguida, a 5,20% appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-14122026/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
+      "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+      "descricao": "O ministro da Fazenda, Dario Durigan, afirmou que o governo pretende enviar, ainda nesta segunda-feira (14), um projeto para combater os chamados supersalários, remunerações de servidores públicos que ultrapassam o teto constitucional. \"A gente tem trabalhado no texto já há um tempo, o governo se incomoda muito com os supersalários que têm no país\", disse ele, em rápida conversa com a imprensa apó",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
       "urgencia": "media",
       "score_relevancia": 3,
-      "pub_date": "Mon, 14 Dec 2026 11:34:29 +0000",
+      "pub_date": "Mon, 14 Dec 2026 13:12:23 -0000",
       "setores": [
-        "Telecom (VIVT3, TIMS3)"
+        "Mercado geral"
       ]
     },
     {
-      "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
-      "descricao": "Os presidentes dos Estados Unidos, Donald Trump, e do Brasil, Luiz Inácio Lula da Silva (PT), falam com jornalistas antes de reunião em Kuala Lumpur. Evelyn Hockstein/Reuters Pouco mais de um mês após vencer as eleições que lhe garantiram um quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) deverá encontrar, pela primeira vez desde sua reeleição, um dos poucos líderes mundiais que ainda ",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
+      "titulo": "Premiê eleito da Espanha exige detalhes sobre orçamento da UE durante negociações",
+      "descricao": "Espera-se que Feijóo se torne o próximo primeiro-ministro do país com ​o apoio do partido de extrema-direita Vox, com ambos os partidos atualmente negociando um programa conjunto. The post Premiê eleito da Espanha exige detalhes sobre orçamento da UE durante negociações appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/mundo/premie-eleito-da-espanha-exige-detalhes-sobre-orcamento-da-ue-durante-negociacoes/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
       "urgencia": "baixa",
       "score_relevancia": 2,
-      "pub_date": "Mon, 14 Dec 2026 09:57:01 -0000",
+      "pub_date": "Mon, 14 Dec 2026 15:48:27 +0000",
       "setores": [
         "Mercado geral"
       ]
@@ -163,76 +168,88 @@
       ]
     },
     {
-      "titulo": "Bill Gates alerta para ataques cibernéticos em 2027 com avanço da IA",
-      "descricao": "Na semana passada, Gates encaminhou uma carta ao Congresso americano com recomendações para a regulamentação da IA, na qual também abordou os potenciais benefícios da tecnologia",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7552874-bill-gates-alerta-para-ataques-ciberneticos-em-2027-com-avanco-da-ia.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "baixa",
-      "score_relevancia": 2,
-      "pub_date": "Fri, 11 Dec 2026 10:17:00 -0300",
-      "setores": [
-        "Tecnologia (TOTS3, LWSA3, POSI3)"
-      ]
-    },
-    {
-      "titulo": "SAIBA MAIS – O que esperar da cúpula do G20 desta semana",
-      "descricao": "As reuniões ocorrerão em ⁠um cenário geopolítico instável -- guerras na Ucrânia e no Irã, um presidente dos EUA cujo partido sofreu derrotas eleitorais em novembro e um escândalo crescente ‌envolvendo a maior fabricante mundial de chips avançados, a Nvidia The post SAIBA MAIS &#8211; O que esperar da cúpula do G20 desta semana appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mundo/saiba-mais-o-que-esperar-da-cupula-do-g20-desta-semana/",
+      "titulo": "Apesar de compra descartada, Caixa ainda pode participar em alguma solução para BRB",
+      "descricao": "Ministro da Fazenda afirmou federalização não é um caminho The post Apesar de compra descartada, Caixa ainda pode participar em alguma solução para BRB appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/economia/apesar-de-compra-descartada-caixa-ainda-pode-participar-em-alguma-solucao-para-brb/",
       "fonte": "Infomoney",
       "categoria": "Mercado",
       "cor": "#4488ff",
       "urgencia": "baixa",
       "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 11:24:45 +0000",
+      "pub_date": "Mon, 14 Dec 2026 15:56:04 +0000",
       "setores": [
         "Mercado geral"
       ]
     },
     {
-      "titulo": "Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito",
-      "descricao": "A Vulcabras aprovou o pagamento de R$ 31,4 milhões em JCP, equivalente a R$ 0,10 bruto e R$ 0,0825 líquido por ação ordinária The post Vulcabras, CPFL, Engie, Porto e TOTVS anunciam proventos; veja quem tem direito appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/vulcabras-cpfl-engie-porto-e-totvs-anunciam-proventos-veja-quem-tem-direito/",
+      "titulo": "Lula convida Marcos Pereira para Ministério de Portos e Aeroportos, dizem aliados",
+      "descricao": "Dirigente partidário se reuniu com presidente da República, Edinho Silva e Hugo Motta no sábado The post Lula convida Marcos Pereira para Ministério de Portos e Aeroportos, dizem aliados appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/politica/lula-convida-marcos-pereira-para-ministerio-de-portos-e-aeroportos-dizem-aliados/",
       "fonte": "Infomoney",
       "categoria": "Mercado",
       "cor": "#4488ff",
       "urgencia": "baixa",
       "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 11:18:46 +0000",
+      "pub_date": "Mon, 14 Dec 2026 15:53:49 +0000",
       "setores": [
-        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)",
-        "Tecnologia (TOTS3, LWSA3, POSI3)",
         "Aviação & Logística (AZUL4, GOLL4, RAIL3)"
       ]
     },
     {
-      "titulo": "Ações da Puma caem mais de 10% após alerta sobre aumento do prejuízo operacional",
-      "descricao": "Espera-se que o problema se estenda até ⁠2027, ​embora ​seu impacto financeiro ainda não esteja ⁠claro, disse o ​analista da Metzler Felix Dennl The post Ações da Puma caem mais de 10% após alerta sobre aumento do prejuízo operacional appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/acoes-da-puma-caem-mais-de-10-apos-alerta-sobre-aumento-do-prejuizo-operacional/",
+      "titulo": "Rappi contrata Morgan Stanley para vender operação, diz site",
+      "descricao": "Fundada na Colômbia, empresa chegou a ter negociações com empresa americana no ano passado, mas negócio não foi para a frente The post Rappi contrata Morgan Stanley para vender operação, diz site appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/business/rappi-contrata-morgan-stanley-para-vender-operacao-diz-site/",
       "fonte": "Infomoney",
       "categoria": "Mercado",
       "cor": "#4488ff",
       "urgencia": "baixa",
       "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 11:05:44 +0000",
+      "pub_date": "Mon, 14 Dec 2026 15:27:32 +0000",
       "setores": [
         "Mercado geral"
       ]
     },
     {
-      "titulo": "Minidólar (WDOF27) mantém viés de alta, mas perda de suportes ameaça tendência",
-      "descricao": "Contrato recuou 0,66% na última sessão; região dos 5.742 pontos é decisiva para avaliar a continuidade do movimento corretivo. The post Minidólar (WDOF27) mantém viés de alta, mas perda de suportes ameaça tendência appeared first on InfoMoney .",
-      "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-14122026/",
-      "fonte": "Infomoney",
-      "categoria": "Mercado",
-      "cor": "#4488ff",
+      "titulo": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
+      "descricao": "Raizen e Grupo Pão de Açúcar entram em recuperação extrajudicial As ações da Raízen subiam mais de 20% por volta das 11h desta segunda-feira (14), após a companhia detalhar as condições dos novos títulos de dívida previstos em seu plano de recuperação extrajudicial, que envolve R$ 61,4 bilhões em créditos financeiros. O documento foi divulgado na sexta-feira (11) e detalha como serão organizadas a",
+      "link": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
       "urgencia": "baixa",
       "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 10:09:00 +0000",
+      "pub_date": "Mon, 14 Dec 2026 15:44:27 -0000",
       "setores": [
-        "Telecom (VIVT3, TIMS3)",
-        "Câmbio / Exportadores"
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)"
+      ]
+    },
+    {
+      "titulo": "Como tirar o passaporte? Veja o passo a passo e o que muda com as novas regras da Polícia Federal",
+      "descricao": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passou a exigir, nesta segunda-feira (14), que os brasileiros tenham uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e adolescentes. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A novidade faz parte da implementação de um n",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/como-tirar-o-passaporte-veja-o-passo-a-passo-e-o-que-muda-com-as-novas-regras-da-policia-federal.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Mon, 14 Dec 2026 15:39:05 -0000",
+      "setores": [
+        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
+      ]
+    },
+    {
+      "titulo": "PF passa a exigir conta no gov.br para emissão de passaporte, inclusive de crianças; veja o que muda",
+      "descricao": "Passaporte brasileiro Jeferson Gonçalves/Rede Amazônica A Polícia Federal (PF) passa a exigir, nesta segunda-feira (14), que os brasileiros tenham uma conta individual no gov.br para solicitar a emissão de passaporte. A mudança vale para pessoas de todas as idades, inclusive crianças e adolescentes. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A novidade faz parte da implementação de um no",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Mon, 14 Dec 2026 12:06:49 -0000",
+      "setores": [
+        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
       ]
     },
     {
@@ -278,148 +295,6 @@
       ]
     },
     {
-      "titulo": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
-      "descricao": "Japão suspende compra de carne de frango do ES após gripe aviária em São Mateus O boi deve perder espaço, e o frango ganhar ainda mais lugar no prato dos brasileiros. A mudança tem a ver tanto com a oferta quanto com o preço das proteínas. Os dados são de um relatório da Consultoria Agro do Itaú BBA. Segundo o levantamento, cada brasileiro deve consumir, em média, 31,4 quilos de carne bovina em 20",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
-      "fonte": "G1 Economia",
-      "categoria": "Economia",
-      "cor": "#009c3b",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 08:00:00 -0000",
-      "setores": [
-        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)",
-        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
-        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)"
-      ]
-    },
-    {
-      "titulo": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
-      "descricao": "Por que o brasileiro parcela tudo? Segundo a economia comportamental, dividir o pagamento reduz a percepção do gasto. Com isso, o cérebro tende a dar mais peso ao valor da parcela do que ao custo total da compra, influenciando a decisão do consumidor (saiba mais no vídeo acima). Ou seja, o parcelamento pode dar a sensação de que você está gastando menos, mesmo quando o valor total da compra é o me",
-      "link": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
-      "fonte": "G1 Economia",
-      "categoria": "Economia",
-      "cor": "#009c3b",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 07:00:01 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-      "descricao": "Mais de um em cada cinco novos Benefícios de Prestação Continuada (BPC) concedidos em 2026 resultou de decisão judicial. Em 2025, as concessões do benefício por determinação da Justiça representaram 35,5% do total. Nos 11 primeiros meses deste ano, o percentual caiu para 22,6%, segundo dados do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS). Apesar da redução, o",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-      "fonte": "G1 Economia",
-      "categoria": "Economia",
-      "cor": "#009c3b",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 03:00:00 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Fachin vota para proibir delegados em gabinetes do STF; Mendonça vê direcionamento e suspende julgamento",
-      "descricao": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, votou nesta segunda-feira (14) para proibir que delegados da Polícia Federal (PF) e policiais e militares atuem nos gabinetes dos ministros como servidores cedidos. Na sequência, o ministro André Mendonça pediu vista (mais prazo ",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 09:41:43 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
-      "descricao": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda (14) O Supremo Tribunal Federal (STF) retoma nesta segunda-feira (15) o julgamento de quatro ações que discutem as regras para a implementação da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso. O julgamento ocorre no plenário virtual. Neste domingo, o relator, ministro Flávio Dino, antecipou seu",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Mon, 14 Dec 2026 03:00:01 -0000",
-      "setores": [
-        "Saúde (HAPV3, RDOR3, FLRY3)"
-      ]
-    },
-    {
-      "titulo": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
-      "descricao": "Lula embarca para a cúpula do G20 nos Estados Unidos O presidente Luiz Inácio Lula da Silva (PT) chegou em Miami, nos Estados Unidos, por volta das 18h30 deste domingo (13). Ele participará da cúpula do G20, marcada para segunda (14) e terça-feira (15). Lula disse que vai se reunir com o presidente da China, Xi Jinping, e com representantes de sindicatos americanos durante a viagem. Também afirmou",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 21:55:08 -0000",
-      "setores": [
-        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
-      ]
-    },
-    {
-      "titulo": "Dino antecipa voto e propõe manter início da escala 5x2 no dia 16, com jornada de 8 horas e 24 minutos durante transição",
-      "descricao": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda (14) O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou seu voto no julgamento sobre a escala 5x2, que será realizado no plenário virtual da Corte nesta segunda (14) e na terça-feira (15). Dino reafirmou as diretrizes de sua decisão liminar de 12 de novembro e propôs manter o início da nova jornada e",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 20:50:13 -0000",
-      "setores": [
-        "Saúde (HAPV3, RDOR3, FLRY3)"
-      ]
-    },
-    {
-      "titulo": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-      "descricao": "Lula embarca para a cúpula do G20 nos Estados Unidos O presidente Luiz Inácio Lula da Silva (PT) embarcou neste domingo (13) para Miami, nos Estados Unidos, onde participará da cúpula do G20, marcada para segunda (14) e terça-feira (15). O presidente afirmou que terá reuniões com o presidente da China, Xi Jinping, e com representantes de sindicatos americanos durante a viagem. 🔎 O G20 reúne as pri",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 12:10:16 -0000",
-      "setores": [
-        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)"
-      ]
-    },
-    {
-      "titulo": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
-      "descricao": "Ministros do Supremo Tribunal Federal (STF) avaliam que a eventual aprovação da redução da maioridade penal pelo Congresso deve levar a Corte a ser provocada para um debate sobre a constitucionalidade da medida. Segundo ministros ouvidos de forma reservada, a questão é polêmica e não haveria um consenso fechado no tribunal sobre o tema e nem a indicação de uma maioria. A eventual discussão no Supr",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 13 Dec 2026 05:00:00 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
-      "descricao": "Lula diz que não há necessidade nenhuma de adiar início da escala 5x2 A Advocacia-Geral da União (AGU) defendeu neste sábado (12) que o Supremo Tribunal Federal (STF) mantenha a data de entrada em vigor da emenda constitucional que estabeleceu a escala de trabalho 5x2 e preserve os atos já editados para regulamentar o assunto A manifestação foi feita em uma das ações que tramita no STF pedindo que",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
-      "fonte": "G1 Política",
-      "categoria": "Política",
-      "cor": "#d4a017",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sat, 12 Dec 2026 22:00:48 -0000",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
       "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
       "descricao": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e uma de carne suína, distribuídas em cinco estados. De 17 a 23 de setembro, o governo chinês avaliou remotamente 17 unidades",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
@@ -448,6 +323,77 @@
       "setores": [
         "Tecnologia (TOTS3, LWSA3, POSI3)",
         "Telecom (VIVT3, TIMS3)"
+      ]
+    },
+    {
+      "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
+      "descricao": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho Monetário Nacional (CMN) aprovou, nesta sexta-feira (11), a ampliação do limite global para operações de crédito contratadas por governos locais. Com a mudança, o teto anual passa de R$ 31,625 bilhões para R$ 32,625 bilhões .",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Fri, 11 Dec 2026 18:32:00 -0300",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
+      ]
+    },
+    {
+      "titulo": "Preço do etanol sobe em 15 estados, cai em 8 e no DF e fica estável em 3",
+      "descricao": "Os dados são da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), compilados pelo AE-Taxas",
+      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7553888-preco-do-etanol-sobe-em-15-estados-cai-em-8-e-no-df-e-fica-estavel-em-3.html",
+      "fonte": "Correio Braziliense Economia",
+      "categoria": "Brasília / DF",
+      "cor": "#ff4466",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Mon, 14 Dec 2026 09:23:00 -0300",
+      "setores": [
+        "Petróleo & Gás (PETR4, PRIO3, RECV3)",
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)"
+      ]
+    },
+    {
+      "titulo": "As ideias de Trabuco para o futuro da Previdência",
+      "descricao": "Proposta defendida pelo futuro ministro da Fazenda prevê revisão permanente das regras de aposentadoria e a combinação do modelo público de repartição com contas individuais de capitalização",
+      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7553778-as-ideias-de-trabuco-para-o-futuro-da-previdencia.html",
+      "fonte": "Correio Braziliense Economia",
+      "categoria": "Brasília / DF",
+      "cor": "#ff4466",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Mon, 14 Dec 2026 05:00:00 -0300",
+      "setores": [
+        "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "\"Brasil tem necessidade enorme de helicópteros\", diz presidente da Helibras",
+      "descricao": "Dirigente da única fabricante de aparelhos a turbina do hemisfério sul detalha o plano de ampliar os modelos produzidos no Brasil. Para ele, o país investe pouco na indústria de defesa, com demandas que vão da segurança ao meio ambiente",
+      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7553647-brasil-tem-necessidade-enorme-de-helicopteros-diz-presidente-da-helibras.html",
+      "fonte": "Correio Braziliense Economia",
+      "categoria": "Brasília / DF",
+      "cor": "#ff4466",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sun, 13 Dec 2026 05:00:00 -0300",
+      "setores": [
+        "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "Governo vai ao STF contra adiamento da escala 5x2",
+      "descricao": "AGU e Presidência pedem a rejeição de ações de entidades patronais",
+      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7553602-governo-vai-ao-stf-contra-adiamento-da-escala-5x2.html",
+      "fonte": "Correio Braziliense Economia",
+      "categoria": "Brasília / DF",
+      "cor": "#ff4466",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Sat, 12 Dec 2026 19:15:00 -0300",
+      "setores": [
+        "Mercado geral"
       ]
     }
   ]
