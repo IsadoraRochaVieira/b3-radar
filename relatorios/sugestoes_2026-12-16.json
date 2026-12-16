@@ -1,0 +1,133 @@
+{
+  "data": "16/12/2026",
+  "data_iso": "2026-12-16",
+  "dia_semana": "Quarta-feira",
+  "turno": "tarde",
+  "macro_resumo": "[Tarde (13:00)] Ibovespa 163.258 (+0.49%). Destaques: TIMS3, ITUB4, BBSE3. Semáforo: VERDE.",
+  "semaforo": "verde",
+  "sugestoes": [
+    {
+      "rank": 1,
+      "ticker": "TIMS3",
+      "acao": "COMPRAR",
+      "preco": "21.22",
+      "entrada": "21.22",
+      "stop": "19.99",
+      "alvo": "24.4",
+      "rsi": 48.1,
+      "score": 65,
+      "porque": "Análise técnica aponta reversão com RSI 48.1 e score de 65 pontos. Entrada em R$ 21.22 com alvo R$ 24.4."
+    },
+    {
+      "rank": 2,
+      "ticker": "ITUB4",
+      "acao": "OBSERVAR",
+      "preco": "37.75",
+      "entrada": "37.75",
+      "stop": "35.64",
+      "alvo": "43.41",
+      "rsi": 34.0,
+      "score": 55,
+      "porque": "RSI em 34.0 — zona neutra. Score 55/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 37.75."
+    },
+    {
+      "rank": 3,
+      "ticker": "BBSE3",
+      "acao": "OBSERVAR",
+      "preco": "34.82",
+      "entrada": "34.82",
+      "stop": "33.15",
+      "alvo": "40.04",
+      "rsi": 34.2,
+      "score": 55,
+      "porque": "RSI em 34.2 — zona neutra. Score 55/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 34.82."
+    },
+    {
+      "rank": 4,
+      "ticker": "RAIZ55",
+      "acao": "OBSERVAR",
+      "preco": "14.3",
+      "entrada": "14.3",
+      "stop": "9.98",
+      "alvo": "16.45",
+      "rsi": 48.4,
+      "score": 50,
+      "porque": "RSI em 48.4 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 14.3."
+    },
+    {
+      "rank": 5,
+      "ticker": "PMAM3",
+      "acao": "OBSERVAR",
+      "preco": "0.12",
+      "entrada": "0.12",
+      "stop": "0.06",
+      "alvo": "0.14",
+      "rsi": 30.8,
+      "score": 50,
+      "porque": "RSI em 30.8 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 0.12."
+    },
+    {
+      "rank": 6,
+      "ticker": "SUZB3",
+      "acao": "OBSERVAR",
+      "preco": "47.48",
+      "entrada": "47.48",
+      "stop": "44.54",
+      "alvo": "54.6",
+      "rsi": 35.0,
+      "score": 50,
+      "porque": "RSI em 35.0 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 47.48."
+    },
+    {
+      "rank": 7,
+      "ticker": "SANB11",
+      "acao": "OBSERVAR",
+      "preco": "25.79",
+      "entrada": "25.79",
+      "stop": "24.4",
+      "alvo": "29.66",
+      "rsi": 32.0,
+      "score": 50,
+      "porque": "RSI em 32.0 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 25.79."
+    },
+    {
+      "rank": 8,
+      "ticker": "SAUD3",
+      "acao": "OBSERVAR",
+      "preco": "15.27",
+      "entrada": "15.27",
+      "stop": "14.14",
+      "alvo": "17.56",
+      "rsi": 45.6,
+      "score": 50,
+      "porque": "RSI em 45.6 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 15.27."
+    },
+    {
+      "rank": 9,
+      "ticker": "BRAP4",
+      "acao": "OBSERVAR",
+      "preco": "15.01",
+      "entrada": "15.01",
+      "stop": "14.08",
+      "alvo": "17.26",
+      "rsi": 26.3,
+      "score": 50,
+      "porque": "RSI em 26.3 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 15.01."
+    },
+    {
+      "rank": 10,
+      "ticker": "VIVA3",
+      "acao": "OBSERVAR",
+      "preco": "14.78",
+      "entrada": "14.78",
+      "stop": "13.33",
+      "alvo": "17.0",
+      "rsi": 34.0,
+      "score": 50,
+      "porque": "RSI em 34.0 — zona neutra. Score 50/100. Aguardar confirmação de volume antes de entrar. Pré-entrada em R$ 14.78."
+    }
+  ]
+}$ 14.78."
+    }
+  ]
+}
