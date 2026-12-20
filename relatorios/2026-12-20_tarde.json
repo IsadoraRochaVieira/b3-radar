@@ -3,7 +3,7 @@
   "data_iso": "2026-12-20",
   "turno": "tarde",
   "turno_label": "Tarde (13:00)",
-  "hora_geracao": "00:45",
+  "hora_geracao": "13:00",
   "resumo": "[Tarde (13:00)] Ibovespa 165.061 (+0.02%). Destaques: BRBI11, CSMG3, BRAV3. Semáforo: VERDE.",
   "resumo_curto": "BRBI11, CSMG3, BRAV3",
   "resumo_executivo": "",
@@ -37,11 +37,11 @@
     "ibovespa_var": 0.02,
     "dolar": "5,68",
     "dolar_var": 0.25,
-    "brent": "90.02",
-    "brent_var": 0.4,
+    "brent": "87.80",
+    "brent_var": 0.0,
     "selic": "13.75",
     "ipca_12m": "4.82",
-    "atualizado_em": "20/12/2026 00:51"
+    "atualizado_em": "20/12/2026 13:05"
   },
   "tops": [
     {
@@ -235,7 +235,7 @@
       "acao": "OBSERVAR",
       "preco": "3.02",
       "rsi": 37.1,
-      "pl": 13.1,
+      "pl": 14.4,
       "atr": 5.8,
       "pontos": [
         "RSI neutro-baixo (37)",
@@ -244,7 +244,7 @@
         "Volume 2.0x acima da média",
         "1.3% acima da mínima de 52 sem — assimetria alta",
         "Estocástico sobrevendido (3)",
-        "P/L atrativo (13.1x)"
+        "P/L atrativo (14.4x)"
       ],
       "tese": null,
       "risco": null,
@@ -2186,11 +2186,11 @@
       "acao": "NEUTRO",
       "preco": "10.54",
       "rsi": 55.8,
-      "pl": 8.2,
+      "pl": 13.0,
       "atr": 4.1,
       "pontos": [
         "Tendência de alta (EMA 9 > 21 > 50)",
-        "P/L atrativo (8.2x)"
+        "P/L atrativo (13.0x)"
       ],
       "tese": null,
       "risco": null,
@@ -2290,13 +2290,13 @@
       "acao": "NEUTRO",
       "preco": "35.85",
       "rsi": 44.0,
-      "pl": 7.6,
+      "pl": 7.5,
       "atr": 2.4,
       "pontos": [
         "RSI neutro-baixo (44)",
         "MACD positivo e acelerando",
         "Tendência de baixa",
-        "P/L atrativo (7.6x)",
+        "P/L atrativo (7.5x)",
         "ROE sólido (69.7%)"
       ],
       "tese": null,
@@ -2589,7 +2589,7 @@
       "acao": "EVITAR",
       "preco": "5.95",
       "rsi": 43.3,
-      "pl": 4.2,
+      "pl": 4.3,
       "atr": 9.9,
       "pontos": [
         "RSI neutro-baixo (43)",
@@ -2867,13 +2867,13 @@
       "acao": "EVITAR",
       "preco": "10.98",
       "rsi": 46.6,
-      "pl": 9.6,
+      "pl": 9.3,
       "atr": 3.4,
       "pontos": [
         "RSI neutro-baixo (47)",
         "Tendência de baixa",
         "14.3% acima da mínima de 52 sem — assimetria alta",
-        "P/L atrativo (9.6x)"
+        "P/L atrativo (9.3x)"
       ],
       "tese": null,
       "risco": null,
@@ -3008,12 +3008,12 @@
       "acao": "EVITAR",
       "preco": "8.59",
       "rsi": 64.7,
-      "pl": 6.9,
+      "pl": 7.0,
       "atr": 4.1,
       "pontos": [
         "Preço esticado (banda superior Bollinger)",
         "Tendência de alta (EMA 9 > 21 > 50)",
-        "P/L atrativo (6.9x)"
+        "P/L atrativo (7.0x)"
       ],
       "tese": null,
       "risco": null,
@@ -3091,12 +3091,12 @@
       "acao": "EVITAR",
       "preco": "9.34",
       "rsi": 52.1,
-      "pl": 5.9,
+      "pl": 6.1,
       "atr": 4.7,
       "pontos": [
         "MACD positivo e acelerando",
         "Tendência de baixa",
-        "P/L atrativo (5.9x)",
+        "P/L atrativo (6.1x)",
         "ROE sólido (37.9%)"
       ],
       "tese": null,
@@ -4226,7 +4226,7 @@
       "acao": "OBSERVAR",
       "preco": "3.02",
       "rsi": 37.1,
-      "pl": 13.1,
+      "pl": 14.4,
       "atr": 5.8,
       "pontos": [
         "RSI neutro-baixo (37)",
@@ -4235,7 +4235,7 @@
         "Volume 2.0x acima da média",
         "1.3% acima da mínima de 52 sem — assimetria alta",
         "Estocástico sobrevendido (3)",
-        "P/L atrativo (13.1x)"
+        "P/L atrativo (14.4x)"
       ],
       "tese": null,
       "risco": null,
@@ -5358,5 +5358,5 @@
       }
     ]
   },
-  "output_raw": "Universo B3: 191 acoes (140 liquidas + 51 gemas de baixa liquidez)\n\n════════════════════════════════════════════════════════════\n  ANALISADOR DE OPORTUNIDADES B3\n  20/12/2026 00:45\n════════════════════════════════════════════════════════════\nAnalisando 191 ativos...\n\n  [1/191] BBDC4.SA...        \n  [2/191] RAIZ44.SA...        \n  [3/191] PETR4.SA...        \n  [4/191] ABEV3.SA...        \n  [5/191] RAIZ55.SA...        \n  [6/191] BBAS3.SA...        \n  [7/191] ITSA4.SA...        \n  [8/191] CSAN3.SA...        \n  [9/191] CPLE3.SA...        \n  [10/191] LREN3.SA...        \n  [11/191] COGN3.SA...        \n  [12/191] CEAB3.SA...        \n  [13/191] ITUB4.SA...        \n  [14/191] BBDC3.SA...        \n  [15/191] VALE3.SA...        \n  [16/191] B3SA3.SA...        \n  [17/191] MGLU3.SA...        \n  [18/191] AXIA3.SA...        \n  [19/191] RDOR3.SA...        \n  [20/191] ONCO3.SA...        \n  [21/191] MRVE3.SA...        \n  [22/191] SBSP3.SA...        \n  [23/191] VAMO3.SA...        \n  [24/191] PCAR3.SA...        \n  [25/191] EQTL3.SA...        \n  [26/191] CSNA3.SA...        \n  [27/191] RENT3.SA...        \n  [28/191] GGBR4.SA...        \n  [29/191] ASAI3.SA...        \n  [30/191] EGIE3.SA...        \n  [31/191] MOTV3.SA...        \n  [32/191] VBBR3.SA...        \n  [33/191] CMIG4.SA...        \n  [34/191] POMO4.SA...        \n  [35/191] PETR3.SA...        \n  [36/191] RAIL3.SA...        \n  [37/191] MOVI3.SA...        \n  [38/191] NATU3.SA...        \n  [39/191] PMAM3.SA...        \n  [40/191] KLBN4.SA...        \n  [41/191] WEGE3.SA...        \n  [42/191] KLBN11.SA...        \n  [43/191] DIRR3.SA...        \n  [44/191] RADL3.SA...        \n  [45/191] ORVR3.SA...        \n  [46/191] PGMN3.SA...        \n  [47/191] ENEV3.SA...        \n  [48/191] ISAE4.SA...        \n  [49/191] UGPA3.SA...        \n  [50/191] SUZB3.SA...        \n  [51/191] BPAC11.SA...        \n  [52/191] HAPV3.SA...        \n  [53/191] GOAU4.SA...        \n  [54/191] BEEF3.SA...        \n  [55/191] USIM5.SA...        \n  [56/191] SAPR11.SA...        \n  [57/191] ALUP11.SA...        \n  [58/191] BBSE3.SA...        \n  [59/191] CSMG3.SA...        \n  [60/191] SIMH3.SA...        \n  [61/191] SMFT3.SA...        \n  [62/191] LWSA3.SA...        \n  [63/191] TIMS3.SA...        \n  [64/191] HYPE3.SA...        \n  [65/191] PASS3.SA...        \n  [66/191] ECOR3.SA...        \n  [67/191] PRIO3.SA...        \n  [68/191] TEND3.SA...        \n  [69/191] GMAT3.SA...        \n  [70/191] ALOS3.SA...        \n  [71/191] VIVA3.SA...        \n  [72/191] CXSE3.SA...        \n  [73/191] CYRE3.SA...        \n  [74/191] AZEV4.SA...        \n  [75/191] CMIN3.SA...        \n  [76/191] MBRF3.SA...        \n  [77/191] VIVT3.SA...        \n  [78/191] CVCB3.SA...        \n  [79/191] EMBJ3.SA...        \n  [80/191] YDUQ3.SA...        \n  [81/191] BHIA3.SA...        \n  [82/191] ENGI11.SA...        \n  [83/191] SBFG3.SA...        \n  [84/191] AUAU3.SA...        \n  [85/191] HBSA3.SA...        \n  [86/191] CURY3.SA...        \n  [87/191] MULT3.SA...        \n  [88/191] SAUD3.SA...        \n  [89/"
+  "output_raw": "Universo B3: 191 acoes (140 liquidas + 51 gemas de baixa liquidez)\n\n════════════════════════════════════════════════════════════\n  ANALISADOR DE OPORTUNIDADES B3\n  20/12/2026 13:00\n════════════════════════════════════════════════════════════\nAnalisando 191 ativos...\n\n  [1/191] BBDC4.SA...        \n  [2/191] RAIZ44.SA...        \n  [3/191] PETR4.SA...        \n  [4/191] ABEV3.SA...        \n  [5/191] RAIZ55.SA...        \n  [6/191] BBAS3.SA...        \n  [7/191] ITSA4.SA...        \n  [8/191] CSAN3.SA...        \n  [9/191] CPLE3.SA...        \n  [10/191] LREN3.SA...        \n  [11/191] COGN3.SA...        \n  [12/191] CEAB3.SA...        \n  [13/191] ITUB4.SA...        \n  [14/191] BBDC3.SA...        \n  [15/191] VALE3.SA...        \n  [16/191] B3SA3.SA...        \n  [17/191] MGLU3.SA...        \n  [18/191] AXIA3.SA...        \n  [19/191] RDOR3.SA...        \n  [20/191] ONCO3.SA...        \n  [21/191] MRVE3.SA...        \n  [22/191] SBSP3.SA...        \n  [23/191] VAMO3.SA...        \n  [24/191] PCAR3.SA...        \n  [25/191] EQTL3.SA...        \n  [26/191] CSNA3.SA...        \n  [27/191] RENT3.SA...        \n  [28/191] GGBR4.SA...        \n  [29/191] ASAI3.SA...        \n  [30/191] EGIE3.SA...        \n  [31/191] MOTV3.SA...        \n  [32/191] VBBR3.SA...        \n  [33/191] CMIG4.SA...        \n  [34/191] POMO4.SA...        \n  [35/191] PETR3.SA...        \n  [36/191] RAIL3.SA...        \n  [37/191] MOVI3.SA...        \n  [38/191] NATU3.SA...        \n  [39/191] PMAM3.SA...        \n  [40/191] KLBN4.SA...        \n  [41/191] WEGE3.SA...        \n  [42/191] KLBN11.SA...        \n  [43/191] DIRR3.SA...        \n  [44/191] RADL3.SA...        \n  [45/191] ORVR3.SA...        \n  [46/191] PGMN3.SA...        \n  [47/191] ENEV3.SA...        \n  [48/191] ISAE4.SA...        \n  [49/191] UGPA3.SA...        \n  [50/191] SUZB3.SA...        \n  [51/191] BPAC11.SA...        \n  [52/191] HAPV3.SA...        \n  [53/191] GOAU4.SA...        \n  [54/191] BEEF3.SA...        \n  [55/191] USIM5.SA...        \n  [56/191] SAPR11.SA...        \n  [57/191] ALUP11.SA...        \n  [58/191] BBSE3.SA...        \n  [59/191] CSMG3.SA...        \n  [60/191] SIMH3.SA...        \n  [61/191] SMFT3.SA...        \n  [62/191] LWSA3.SA...        \n  [63/191] TIMS3.SA...        \n  [64/191] HYPE3.SA...        \n  [65/191] PASS3.SA...        \n  [66/191] ECOR3.SA...        \n  [67/191] PRIO3.SA...        \n  [68/191] TEND3.SA...        \n  [69/191] GMAT3.SA...        \n  [70/191] ALOS3.SA...        \n  [71/191] VIVA3.SA...        \n  [72/191] CXSE3.SA...        \n  [73/191] CYRE3.SA...        \n  [74/191] AZEV4.SA...        \n  [75/191] CMIN3.SA...        \n  [76/191] MBRF3.SA...        \n  [77/191] VIVT3.SA...        \n  [78/191] CVCB3.SA...        \n  [79/191] EMBJ3.SA...        \n  [80/191] YDUQ3.SA...        \n  [81/191] BHIA3.SA...        \n  [82/191] ENGI11.SA...        \n  [83/191] SBFG3.SA...        \n  [84/191] AUAU3.SA...        \n  [85/191] HBSA3.SA...        \n  [86/191] CURY3.SA...        \n  [87/191] MULT3.SA...        \n  [88/191] SAUD3.SA...        \n  [89/"
 }

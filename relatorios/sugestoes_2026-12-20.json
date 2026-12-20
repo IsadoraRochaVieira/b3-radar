@@ -2,8 +2,8 @@
   "data": "20/12/2026",
   "data_iso": "2026-12-20",
   "dia_semana": "Domingo",
-  "turno": "manha",
-  "macro_resumo": "[Manhã (08:30)] Ibovespa 165.061 (+0.02%). Destaques: BRBI11, CSMG3, BRAV3. Semáforo: VERDE.",
+  "turno": "tarde",
+  "macro_resumo": "[Tarde (13:00)] Ibovespa 165.061 (+0.02%). Destaques: BRBI11, CSMG3, BRAV3. Semáforo: VERDE.",
   "semaforo": "verde",
   "sugestoes": [
     {
@@ -16,7 +16,7 @@
       "alvo": "10.37",
       "rsi": 30.9,
       "score": 65,
-      "porque": "Análise técnica aponta reversão com RSI 30.9 e score de 65 pontos. Entrada em R$ 9.02 com alvo R$ 10.37."
+      "porque": "RSI em 30.9 — zona de sobrevenda técnica. Score 65/100 indica pressão compradora se acumulando. Stop em R$ 8.08 limita risco."
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@
       "alvo": "67.91",
       "rsi": 45.6,
       "score": 60,
-      "porque": "Análise técnica aponta reversão com RSI 45.6 e score de 60 pontos. Entrada em R$ 59.05 com alvo R$ 67.91."
+      "porque": "RSI em 45.6 — zona de sobrevenda técnica. Score 60/100 indica pressão compradora se acumulando. Stop em R$ 54.44 limita risco."
     },
     {
       "rank": 3,
@@ -40,7 +40,7 @@
       "alvo": "12.07",
       "rsi": 27.7,
       "score": 60,
-      "porque": "RSI em 27.7 — zona de sobrevenda técnica. Score 60/100 indica pressão compradora se acumulando. Stop em R$ 9.32 limita risco."
+      "porque": "Análise técnica aponta reversão com RSI 27.7 e score de 60 pontos. Entrada em R$ 10.5 com alvo R$ 12.07."
     },
     {
       "rank": 4,
