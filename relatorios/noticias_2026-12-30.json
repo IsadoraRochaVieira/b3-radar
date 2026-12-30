@@ -1,24 +1,51 @@
 {
-  "coletado_em": "30/12/2026 07:35",
-  "total": 23,
-  "urgentes": 0,
+  "coletado_em": "30/12/2026 08:35",
+  "total": 30,
+  "urgentes": 1,
   "destaque": {
-    "titulo": "Mercado eleva projeção da inflação de 2026 para 5,21% no último Focus do ano",
-    "descricao": "Estimativa para o PIB recua pela segunda semana consecutiva, enquanto previsões para juros e câmbio permanecem estáveis em 2027",
-    "link": "https://www.correiobraziliense.com.br/economia/2026/12/7560237-mercado-eleva-projecao-da-inflacao-de-2026-para-521-no-ultimo-focus-do-ano.html",
-    "fonte": "Correio Braziliense Economia",
-    "categoria": "Brasília / DF",
-    "cor": "#ff4466",
-    "urgencia": "media",
-    "score_relevancia": 4,
-    "pub_date": "Mon, 28 Dec 2026 09:37:34 -0300",
+    "titulo": "'Loucos' e 'vacas': críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
+    "descricao": "Logotipo da grife Gucci na fachada de uma loja em Paris, França, em 23 de dezembro de 2026 REUTERS/Sarah Meyssonnier As ações do grupo francês de luxo Kering, dono da Gucci, caíam quase 4% nesta quarta-feira (30), em meio à repercussão de vídeos vazados que mostram executivos da companhia fazendo comentários polêmicos sobre clientes e produtos da grife italiana. O episódio aumenta a pressão sobre ",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
+    "fonte": "G1 Economia",
+    "categoria": "Economia",
+    "cor": "#009c3b",
+    "urgencia": "alta",
+    "score_relevancia": 1,
+    "pub_date": "Wed, 30 Dec 2026 11:04:06 -0000",
     "setores": [
-      "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
-      "Telecom (VIVT3, TIMS3)",
-      "Câmbio / Exportadores"
+      "Mercado geral"
     ]
   },
   "noticias": [
+    {
+      "titulo": "'Loucos' e 'vacas': críticas de CEO a clientes da Gucci ampliam crise e pressionam ações do grupo",
+      "descricao": "Logotipo da grife Gucci na fachada de uma loja em Paris, França, em 23 de dezembro de 2026 REUTERS/Sarah Meyssonnier As ações do grupo francês de luxo Kering, dono da Gucci, caíam quase 4% nesta quarta-feira (30), em meio à repercussão de vídeos vazados que mostram executivos da companhia fazendo comentários polêmicos sobre clientes e produtos da grife italiana. O episódio aumenta a pressão sobre ",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/criticas-de-ceo-a-clientes-da-gucci-ampliam-crise-e-pressionam-acoes-do-grupo.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "alta",
+      "score_relevancia": 1,
+      "pub_date": "Wed, 30 Dec 2026 11:04:06 -0000",
+      "setores": [
+        "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "Ações do Banco do Brasil sobem 2,54% com confirmação de mudança no comando",
+      "descricao": "O Banco do Brasil (BB) soma R$ 1,64 bilhão em valores relacionados à renegociação de dívidas rurais em Mato Grosso Reprodução As ações do Banco do Brasil (BB) subiram 2,54% nesta terça-feira (29), registrando o melhor desempenho entre os bancos que compõem o Ibovespa, principal índice da bolsa brasileira. A alta ocorreu em meio à expectativa de mudança no comando do banco estatal. À tarde, a insti",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 4,
+      "pub_date": "Tue, 29 Dec 2026 16:27:34 -0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Todos os ativos"
+      ]
+    },
     {
       "titulo": "Mercado eleva projeção da inflação de 2026 para 5,21% no último Focus do ano",
       "descricao": "Estimativa para o PIB recua pela segunda semana consecutiva, enquanto previsões para juros e câmbio permanecem estáveis em 2027",
@@ -36,6 +63,20 @@
       ]
     },
     {
+      "titulo": "Petrobras (PETR4) pode renovar recordes em 2027? O que dizem gráficos e fundamentos",
+      "descricao": "Após acumular alta superior de quase 50% em 2026, ações da estatal preservam tendência de alta, enquanto analistas projetam dividendos maiores mesmo diante da perspectiva de queda no lucro The post Petrobras (PETR4) pode renovar recordes em 2027? O que dizem gráficos e fundamentos appeared first on InfoMoney .",
+      "link": "https://www.infomoney.com.br/mercados/petrobras-petr4-2027-analise-tecnica-fundamentos/",
+      "fonte": "Infomoney",
+      "categoria": "Mercado",
+      "cor": "#4488ff",
+      "urgencia": "media",
+      "score_relevancia": 3,
+      "pub_date": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "setores": [
+        "Petróleo & Gás (PETR4, PRIO3, RECV3)"
+      ]
+    },
+    {
       "titulo": "32 ativos mais que dobram volume de negociação na B3 em 2026; veja quais",
       "descricao": "Giro diário do grupo saltou de R$ 1,19 bilhão para R$ 3,03 bilhões; Banco Pine lidera ranking, e 75% dos papéis estão fora do Ibovespa The post 32 ativos mais que dobram volume de negociação na B3 em 2026; veja quais appeared first on InfoMoney .",
       "link": "https://www.infomoney.com.br/mercados/32-ativos-cresceram-mais-de-100-volume-de-negociacao-em-2026/",
@@ -47,6 +88,51 @@
       "pub_date": "Wed, 30 Dec 2026 10:00:00 +0000",
       "setores": [
         "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Todos os ativos"
+      ]
+    },
+    {
+      "titulo": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+      "descricao": "Soja é um dos principais produtos de exportação do Brasil para a UE que será atingido pela nova legislaçã Divulgação Após dois anos de adiamento, a União Europeia começa a proibir, nesta quarta-feira (30), a importação de produtos vindos de áreas desmatadas após 31 de dezembro de 2020. A restrição faz parte da lei antidesmatamento do bloco (EUDR, na sigla em inglês), que passa a valer agora para g",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 3,
+      "pub_date": "Wed, 30 Dec 2026 03:00:01 -0000",
+      "setores": [
+        "Mineração & Siderurgia (VALE3, CSNA3, GGBR4, USIM5)",
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)",
+        "Câmbio / Exportadores"
+      ]
+    },
+    {
+      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+      "descricao": "Fachada do Ministério da Fazenda, na Esplanada dos Ministérios Bianca Marinho/G1 As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se as receitas ficam acima as despesas, o resultado é um superávit primário",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 3,
+      "pub_date": "Tue, 29 Dec 2026 17:36:17 -0000",
+      "setores": [
+        "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "Ações do Magazine Luiza tombam quase 20% após empresa negar negociações com gigante chinesa",
+      "descricao": "Imagem de arquivo mostra loja do Magazine Luiza em SP Daniel Teixeira/Estadão Conteúdo As ações do Magazine Luiza despencaram 19,76% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo chinês de comércio eletrônico JD. Os papéis encerraram o dia cotados a R$ 8,08, no pior desempenho entre as empresas do Ibovespa. Na véspera, haviam fechado a R$",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "media",
+      "score_relevancia": 3,
+      "pub_date": "Tue, 29 Dec 2026 15:09:01 -0000",
+      "setores": [
+        "Varejo & Consumo (MGLU3, LREN3, ASAI3, ABEV3)",
         "Todos os ativos"
       ]
     },
@@ -92,6 +178,50 @@
       "pub_date": "Wed, 30 Dec 2026 10:00:00 +0000",
       "setores": [
         "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "O conglomerado secreto que domina a economia de Cuba",
+      "descricao": "Raúl Castro em 2016, durante seu mandato como presidente de Cuba Chesnot/Getty Images via BBC Os Estados Unidos lançaram, na madrugada de segunda-feira (28), um ataque contra o porto de Havana. O presidente americano, Donald Trump, disse ter destruído uma instalação militar e um estaleiro naval onde, segundo ele, Cuba construía e testava drones de ataque. O governo cubano negou que houvesse armas ",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 2,
+      "pub_date": "Wed, 30 Dec 2026 11:22:06 -0000",
+      "setores": [
+        "Aviação & Logística (AZUL4, GOLL4, RAIL3)"
+      ]
+    },
+    {
+      "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+      "descricao": "Exportação da carne de frango Reuters O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia (UE). A solicitação foi apresentada em conjunto pelos ministérios das Relações Exteriores e da Agricultura e prevê a possibilidade de adoçã",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 2,
+      "pub_date": "Tue, 29 Dec 2026 19:50:28 -0000",
+      "setores": [
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)",
+        "Frigoríficos (JBSS3, MRFG3, BEEF3)",
+        "Câmbio / Exportadores"
+      ]
+    },
+    {
+      "titulo": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+      "descricao": "Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT) para Rossano Maranhão assumir a presidência do banco. Ele já presidiu o banco durante o primeiro mandato de Lula. Em fato relevante divulgado ao mercado, o BB informou que recebeu um ofício do Ministério da Fazenda com",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 2,
+      "pub_date": "Tue, 29 Dec 2026 19:12:20 -0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)"
       ]
     },
     {
@@ -176,6 +306,37 @@
       "pub_date": "Wed, 30 Dec 2026 08:58:52 +0000",
       "setores": [
         "Mercado geral"
+      ]
+    },
+    {
+      "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "descricao": "Agora no g1 O Banco Central (BC) divulgou nesta segunda-feira (28) novas regras para a oferta de empréstimos na hora de fazer um PIX. As instituições terão de pedir autorização antes de exibir essas ofertas e informar quanto o cliente vai pagar se contratar o crédito. As exigências deverão ser adotadas a partir de 1º de julho de 2027. 📱Favorite o g1 no Google e acompanhe as principais notícias do ",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "fonte": "G1 Economia",
+      "categoria": "Economia",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Tue, 29 Dec 2026 14:55:53 -0000",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Telecom (VIVT3, TIMS3)"
+      ]
+    },
+    {
+      "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+      "descricao": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). Notícias r",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+      "fonte": "Agência Brasil",
+      "categoria": "Política Econômica",
+      "cor": "#009c3b",
+      "urgencia": "baixa",
+      "score_relevancia": 1,
+      "pub_date": "Wed, 30 Dec 2026 08:06:00 -0300",
+      "setores": [
+        "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
+        "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)",
+        "Varejo & Consumo (MGLU3, LREN3, ASAI3, ABEV3)"
       ]
     },
     {
@@ -291,62 +452,6 @@
       "setores": [
         "Bancos (ITUB4, BBDC4, BBAS3, SANB11, B3SA3)",
         "Agro (SLCE3, SMTO3, AGRO3, RAIZ4)"
-      ]
-    },
-    {
-      "titulo": "IBGE prevê efeitos da mudança na jornada de trabalho nos próximos meses",
-      "descricao": "As empresas precisarão avaliar os impactos das alterações sobre seus custos e receitas para decidir se ampliam as contratações ou modificam seus horários de funcionamento",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7560957-ibge-preve-efeitos-da-mudanca-na-jornada-de-trabalho-nos-proximos-meses.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Tue, 29 Dec 2026 16:19:00 -0300",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Governo Central tem déficit primário de R$ 9 bi em novembro, revela Tesouro",
-      "descricao": "O resultado primário do mês passado foi melhor do que o registrado em novembro de 2025, quando o saldo nas contas do Governo Central foi negativo em R$ 20,148 bilhões",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7560954-governo-central-tem-deficit-primario-de-rs-9-bi-em-novembro-revela-tesouro.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Tue, 29 Dec 2026 15:59:00 -0300",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "Flamengo decide esperar por patrocínio milionário até março",
-      "descricao": "Clube carioca mantém acordo suspenso à espera de decisão do Congresso sobre a MP das Bets; entenda os próximos passos para o futuro da parceria",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7560010-flamengo-decide-esperar-por-patrocinio-milionario-ate-marco.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 27 Dec 2026 13:00:00 -0300",
-      "setores": [
-        "Mercado geral"
-      ]
-    },
-    {
-      "titulo": "IA ganha autonomia em 2026 e amplia riscos de segurança para 2027",
-      "descricao": "Com a execução autônoma de tarefas, a ascensão dos chamados agentes redefine as ameaças cibernéticas. No Congresso, o marco legal terminou o ano sem votação definitiva, adiada para fevereiro",
-      "link": "https://www.correiobraziliense.com.br/economia/2026/12/7559618-ia-ganha-autonomia-em-2026-e-amplia-riscos-de-seguranca-para-2027.html",
-      "fonte": "Correio Braziliense Economia",
-      "categoria": "Brasília / DF",
-      "cor": "#ff4466",
-      "urgencia": "baixa",
-      "score_relevancia": 1,
-      "pub_date": "Sun, 27 Dec 2026 05:00:00 -0300",
-      "setores": [
-        "Mercado geral"
       ]
     }
   ]

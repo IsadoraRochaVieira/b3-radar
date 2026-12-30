@@ -1,0 +1,181 @@
+ticker;preco;var_1d;var_5d;var_20d;rsi;macd_hist;bb_pct;vol_ratio;atr_pct;dist_min52;dist_max52;pl;pvp;dy;roe;score;classificacao;score_trader;classificacao_trader;sinais_trader;liquidez;gema;volume_dia;alerta_spike
+ALPA4;9,58;2,24;-10,22;-30,02;26,4;-0,057;16,0;0,6;4,95;2,2;95,0;9.4;1,71;-;17.4%;55;OBSERVAR;65;FORTE OPORTUNIDADE;['RSI sobrevendido (26)', 'Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 5.0%)'];alta;False;1309200;False
+BRKM5;1,64;-9,89;-6,29;-19,21;31,6;0,058;11,8;1,83;11,23;3,1;740,2;-;-0,1;-;-;50;OBSERVAR;80;FORTE OPORTUNIDADE;['RSI sobrevendido (32)', 'Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 11.2%)', 'Volume alto (1.8x)'];alta;False;9586900;False
+BEEF3;3,62;-2,69;-7,42;-6,94;44,0;-0,032;2,9;0,42;4,48;50,2;74,0;-;4,97;-;-21.9%;50;OBSERVAR;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 4.5%)'];alta;False;4377100;False
+RAIZ55;11,35;-6,97;-17,75;-33,35;40,1;-0,739;7,8;1,98;16,3;5304,8;141,7;-;-9,6;-;-1742.3%;45;OBSERVAR;50;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 16.3%)', 'Volume alto (2.0x)'];alta;False;36458100;False
+BRAP4;14,84;-0,54;-0,6;-11,46;29,7;0,019;22,0;1,02;2,65;1,2;65,2;10.6;0,71;-;3.6%;45;OBSERVAR;30;NEUTRO;['RSI sobrevendido (30)'];alta;False;3226100;False
+OBTC3;3,8;-2,81;-6,17;-35,15;25,5;0,007;20,5;0,93;7,56;1,3;167,9;-;0,7;-;-;45;OBSERVAR;65;FORTE OPORTUNIDADE;['RSI sobrevendido (25)', 'MACD cruzou para positivo', 'Volatilidade alta (ATR 7.6%)'];alta;False;1253800;False
+KEPL3;7,16;3,02;0,42;-3,24;46,4;-0,103;20,0;0,34;4,65;28,5;46,6;12.3;1,53;-;13.0%;45;OBSERVAR;45;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 4.6%)', 'Small Cap (potencial alto)'];baixa;True;615800;False
+PRNR3;10,48;0,87;-2,42;-22,94;27,8;0,062;23,9;0,6;4,32;1,3;119,1;13.1;1,24;-;10.4%;45;OBSERVAR;55;OBSERVAR;['RSI sobrevendido (28)', 'Volatilidade alta (ATR 4.3%)', 'Small Cap (potencial alto)'];baixa;True;331000;False
+CMIG4;10,89;0,83;-0,9;-1,78;51,2;-0,013;44,0;1,48;2,1;13,4;19,2;6.9;1,01;-;18.6%;40;OBSERVAR;0;EVITAR;[];alta;False;27292700;False
+BHIA3;0,54;-8,47;-14,29;-25,0;33,2;0,001;-0,0;1,94;10,9;86,2;548,1;-;-0,06;-;-;40;OBSERVAR;80;FORTE OPORTUNIDADE;['RSI sobrevendido (33)', 'Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 10.9%)', 'Volume alto (1.9x)'];alta;False;15097500;False
+NATU3;3,83;-1,03;-9,46;-21,19;34,6;0,037;8,6;0,55;7,08;3,2;191,1;-;0,42;-;-1.4%;40;OBSERVAR;65;FORTE OPORTUNIDADE;['RSI sobrevendido (35)', 'Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 7.1%)'];alta;False;7339100;False
+VVEO3;0,47;-2,08;-4,08;-11,32;36,2;0,004;17,4;1,91;8,38;2,2;295,7;-;0,06;-;-12.2%;40;OBSERVAR;50;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 8.4%)', 'Volume alto (1.9x)'];alta;False;1970700;False
+VULC3;8,55;2,76;-1,27;-25,52;29,4;0,039;24,8;0,61;4,58;3,4;133,2;2.7;0,96;-;19.9%;40;OBSERVAR;45;OBSERVAR;['RSI sobrevendido (29)', 'Volatilidade alta (ATR 4.6%)'];alta;False;1390900;False
+AMER3;3,32;-2,06;-10,27;-20,57;34,0;-0,013;10,8;0,84;6,83;0,6;137,7;-;0,17;-;-17.8%;40;OBSERVAR;65;FORTE OPORTUNIDADE;['RSI sobrevendido (34)', 'Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 6.8%)'];alta;False;1143100;False
+EGIE3;26,26;0,84;1,23;-0,44;52,1;0,158;73,4;0,35;2,16;7,3;44,5;8.1;1,74;28.0%;23.3%;40;OBSERVAR;0;EVITAR;[];alta;False;1131100;False
+CEAB3;6,94;1,46;-11,48;-22,8;38,3;-0,046;11,3;0,8;6,84;10,0;109,9;3.2;0,52;-;17.7%;35;NEUTRO;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 6.8%)'];alta;False;7749400;False
+DXCO3;4,2;1,2;-2,33;-22,51;32,6;-0,023;22,0;2,34;4,71;4,2;101,7;-;0,56;-;-1.5%;35;NEUTRO;60;FORTE OPORTUNIDADE;['RSI sobrevendido (33)', 'Volatilidade alta (ATR 4.7%)', 'Volume alto (2.3x)'];alta;False;6692600;False
+AZEV3;10,05;-27,17;-7,12;-38,15;45,3;0,097;28,1;1,48;24,14;717,1;87,9;-;10,78;-;-268.9%;35;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 24.1%)'];alta;False;3899200;False
+LIGT3;2,34;-4,49;-10,69;-13,33;38,4;0,005;15,3;0,88;6,69;1,7;152,1;0.7;0,33;-;27.5%;35;NEUTRO;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 6.7%)'];alta;False;2897600;False
+CSMG3;56,68;-0,82;-4,01;-9,89;40,2;-0,897;-0,2;0,41;4,06;36,7;19,1;17.0;2,36;-;14.3%;35;NEUTRO;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 4.1%)'];alta;False;2014100;False
+SAUD3;14,28;-0,49;-6,67;-7,88;35,6;-0,15;-1,3;0,39;3,76;43,1;16,6;10.3;2,12;-;20.0%;35;NEUTRO;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 3.8%)'];alta;False;1829200;False
+EVEN3;2,7;-0,37;-1,82;-25,82;30,7;0,027;29,3;0,87;6,03;3,1;208,4;3.1;0,28;-;7.8%;35;NEUTRO;45;OBSERVAR;['RSI sobrevendido (31)', 'Volatilidade alta (ATR 6.0%)'];alta;False;1037800;False
+MGLU3;8,08;-19,76;-9,72;-23,7;44,5;-0,072;22,6;1,53;11,37;114,9;72,4;-;0,56;-;-0.1%;30;NEUTRO;30;NEUTRO;['Volatilidade alta (ATR 11.4%)', 'Volume alto (1.5x)'];alta;False;69307200;False
+ITUB4;39,32;-0,05;2,42;-7,94;46,2;0,173;46,5;0,66;2,25;5,5;29,2;9.3;1,89;-;21.0%;30;NEUTRO;0;EVITAR;[];alta;False;17041400;False
+CXSE3;19,25;1,48;3,22;-6,19;49,5;0,113;65,2;1,54;2,18;28,0;15,4;12.7;4,12;-;33.2%;30;NEUTRO;15;EVITAR;['Volume alto (1.5x)'];alta;False;11636000;False
+ASAI3;10,28;4,26;-6,46;-4,51;53,6;-0,013;56,4;0,72;4,8;53,8;33,9;12.0;2,05;-;19.3%;30;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.8%)'];alta;False;11153100;False
+ITSA4;12,9;0,31;1,74;-8,29;46,2;0,034;43,6;0,49;2,2;14,9;28,7;7.6;1,48;-;18.9%;30;NEUTRO;0;EVITAR;[];alta;False;11031200;False
+RENT3;28,27;2,28;1,21;-16,7;45,4;0,323;49,6;0,51;4,6;10,1;90,1;7.2;1,13;-;16.3%;30;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.6%)'];alta;False;5618300;False
+CBAV3;11,48;0,17;0,09;1,15;59,8;0,004;82,8;1,59;0,58;66,4;0,3;7.0;1,32;-;22.6%;30;NEUTRO;15;EVITAR;['Volume alto (1.6x)'];alta;False;4331900;False
+FIQE3;7,09;-0,14;0,71;2,75;78,1;-0,04;82,3;2,4;1,33;66,4;7,9;11.3;2,2;-;18.0%;30;NEUTRO;-55;EVITAR;['Volume alto (2.4x)', '⚠️ Movimento extremo já realizado — risco de perseguir preço'];alta;False;3183400;False
+VIVA3;14,1;1,73;-1,33;-20,83;35,6;0,124;28,8;0,62;4,66;3,1;137,7;6.2;1,01;-;16.6%;30;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.7%)'];alta;False;2098800;False
+GGPS3;10,77;0,37;4,77;-11,21;48,9;0,107;54,5;0,48;4,07;8,6;82,5;8.2;1,75;-;21.6%;30;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.1%)'];alta;False;1773400;False
+TIMS3;21,92;0,41;3,01;0,66;58,5;-0,013;78,6;0,32;2,36;32,4;26,8;12.8;2,06;-;16.3%;30;NEUTRO;0;EVITAR;[];alta;False;1728900;False
+GRND3;3,53;0,57;1,15;-14,11;43,5;0,005;39,1;0,55;3,04;7,4;36,1;5.7;0,97;-;15.3%;30;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 3.0%)'];alta;False;1357200;False
+IRBR3;58,0;0,96;-6,59;-10,73;38,3;-0,579;9,7;1,88;3,46;19,2;23,3;-;0,97;-;-5.9%;30;NEUTRO;50;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 3.5%)', 'Volume alto (1.9x)'];alta;False;1352300;False
+CPFE3;42,48;1,0;1,07;-6,14;46,6;0,094;47,1;0,54;2,15;5,6;24,7;8.3;2,05;-;25.5%;30;NEUTRO;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;918100;False
+SHUL4;3,85;0,34;-0,43;-5,69;38,1;0,005;25,2;1,39;2,32;1,4;39,2;5.6;0,86;-;15.5%;30;NEUTRO;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;889300;False
+TFCO4;8,85;2,08;-0,23;-14,9;35,6;0,046;30,0;0,52;3,55;3,9;99,1;8.2;2,19;-;25.7%;30;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.5%)', 'Small Cap (potencial alto)'];baixa;True;524500;False
+PNVL3;11,25;0,63;-3,18;-8,61;40,9;-0,063;11,9;0,61;3,96;14,8;44,8;11.5;1,25;-;11.4%;30;NEUTRO;45;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 4.0%)', 'Small Cap (potencial alto)'];baixa;True;408100;False
+AZTE3;0,58;0,0;0,0;-17,14;36,9;0,008;19,0;0,51;8,66;3,6;882,8;-;0,08;-;-5.3%;30;NEUTRO;45;OBSERVAR;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 8.7%)', 'Small Cap (potencial alto)'];baixa;True;311400;False
+RAIL3;15,81;1,28;-0,19;-11,18;47,5;0,01;44,1;5,57;3,17;30,0;23,6;23.6;1,97;-;8.7%;25;NEUTRO;50;OBSERVAR;['MACD cruzou para positivo', 'Volatilidade alta (ATR 3.2%)', 'Volume alto (5.6x)'];alta;False;97314900;False
+BBAS3;14,92;2,54;-1,39;-11,72;42,5;0,051;32,9;0,77;4,22;6,4;83,7;7.7;0,47;-;9.8%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.2%)'];alta;False;30655700;False
+BBDC4;14,02;0,33;1,32;-10,36;48,8;0,12;55,0;0,47;3,06;7,3;56,8;5.9;0,76;-;14.2%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;26423800;False
+CVCB3;0,62;-1,59;1,64;-21,52;35,0;0,008;27,8;0,9;7,99;3,3;350,0;-;1,07;-;-48.2%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 8.0%)'];alta;False;7618000;False
+AXIA3;49,67;1,12;2,58;-1,97;54,1;0,319;73,4;0,59;2,61;9,8;36,6;12.7;1,18;-;16.4%;25;NEUTRO;0;EVITAR;[];alta;False;7411400;False
+SBSP3;27,51;0,0;-0,58;-8,15;45,5;-0,096;29,0;0,4;2,52;22,1;24,9;12.8;2,07;-;16.3%;25;NEUTRO;0;EVITAR;[];alta;False;6252600;False
+GOAU4;11,59;2,75;5,94;-0,34;59,9;0,048;76,9;0,66;3,01;57,8;13,1;15.9;0,78;-;5.0%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 3.0%)'];alta;False;6136100;False
+LWSA3;3,1;0,0;2,65;-12,43;41,4;0,014;30,4;0,61;4,86;4,0;88,1;14.1;0,71;-;5.1%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.9%)'];alta;False;2190200;False
+YDUQ3;10,01;2,88;2,04;-9,15;52,5;0,006;55,8;0,51;4,69;53,1;42,3;19.3;0,84;-;4.2%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.7%)'];alta;False;2020500;False
+AZZA3;14,1;2,17;1,44;-14,39;44,3;0,095;42,0;0,7;5,96;6,1;104,7;8.7;0,35;-;4.1%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 6.0%)'];alta;False;2015700;False
+SUZB3;48,49;0,1;2,08;-5,04;44,0;-0,178;34,6;0,31;2,7;26,0;20,8;7.2;1,16;-;16.2%;25;NEUTRO;0;EVITAR;[];alta;False;1677300;False
+MYPK3;10,26;1,28;3,43;-1,61;55,4;0,024;65,1;1,22;3,65;30,7;15,3;38.0;0,38;-;3.6%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 3.6%)'];alta;False;1669900;False
+EZTC3;9,46;0,32;1,39;-14,93;41,3;0,05;28,5;0,37;4,46;10,1;110,8;6.2;0,5;-;8.6%;25;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.5%)'];alta;False;1081500;False
+FESA4;4,5;-2,17;0,0;-13,96;36,7;0,024;23,9;0,61;3,57;0,4;97,8;9.6;0,45;-;5.0%;25;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.6%)', 'Small Cap (potencial alto)'];baixa;True;652500;False
+SOJA3;4,05;-0,74;0,0;-24,16;31,5;0,061;28,0;0,39;5,54;6,9;126,7;-;0,43;-;4.9%;25;NEUTRO;55;OBSERVAR;['RSI sobrevendido (32)', 'Volatilidade alta (ATR 5.5%)', 'Small Cap (potencial alto)'];baixa;True;474100;False
+ALLD3;7,65;0,0;0,66;3,1;59,8;-0,051;48,7;0,41;4,11;95,3;9,7;5.8;0,46;-;8.1%;25;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 4.1%)', 'Small Cap (potencial alto)'];baixa;True;451700;False
+OPCT3;8,35;1,46;2,83;-5,22;45,5;0,023;43,1;0,36;3,61;8,4;40,2;13.0;1,01;-;5.8%;25;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.6%)', 'Small Cap (potencial alto)'];baixa;True;406600;False
+ETER3;3,66;0,0;7,65;13,31;59,2;0,013;80,2;2,37;5,17;38,1;17,7;8.7;0,26;-;0.5%;25;NEUTRO;40;OBSERVAR;['Volatilidade alta (ATR 5.2%)', 'Volume alto (2.4x)', 'Small Cap (potencial alto)'];baixa;True;359100;False
+MDIA3;15,26;0,07;-0,65;-5,09;43,2;0,062;42,3;0,37;3,03;3,7;70,5;8.7;0,59;-;7.0%;25;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.0%)', 'Small Cap (potencial alto)'];baixa;True;320900;False
+DMVF3;4,61;-2,54;1,99;-4,36;49,6;0,057;57,6;5,37;4,69;8,7;62,7;10.2;0,25;-;2.5%;25;NEUTRO;40;OBSERVAR;['Volatilidade alta (ATR 4.7%)', 'Volume alto (5.4x)', 'Small Cap (potencial alto)'];baixa;True;241600;False
+BLAU3;10,85;3,14;2,94;9,6;59,8;0,032;81,2;0,82;3,73;32,0;30,7;13.1;1,05;-;8.4%;25;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;202900;False
+PRIO3;59,95;2,25;8,31;-3,2;53,4;0,484;65,0;2,89;3,2;49,2;24,4;7.9;1,54;-;21.7%;20;NEUTRO;30;NEUTRO;['Volatilidade alta (ATR 3.2%)', 'Volume alto (2.9x)'];alta;False;22662900;False
+B3SA3;15,36;0,39;0,85;-10,85;48,2;0,08;45,7;0,56;3,74;29,8;58,1;14.2;4,05;-;29.5%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 3.7%)'];alta;False;20238400;False
+DIRR3;8,82;-5,36;-5,57;-14,7;44,0;0,037;33,6;0,96;4,68;13,2;92,1;5.6;1,82;-;37.9%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.7%)'];alta;False;11095500;False
+MRVE3;4,63;1,98;-2,94;-21,79;41,2;-0,059;12,8;0,71;6,84;20,3;127,4;-;0,56;-;-8.8%;20;NEUTRO;35;NEUTRO;['Preço tocando banda inferior Bollinger', 'Volatilidade alta (ATR 6.8%)'];alta;False;9683400;False
+VALE3;54,84;-0,69;-0,33;-4,11;36,4;0,112;21,1;0,5;2,46;1,2;62,5;66.1;1,2;-;0.3%;20;NEUTRO;0;EVITAR;[];alta;False;9254300;False
+POMO4;3,08;0,33;1,32;-18,52;36,6;0,028;37,5;0,46;4,05;3,4;122,3;3.6;0,9;-;24.5%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 4.0%)'];alta;False;8387700;False
+MOTV3;15,87;0,44;1,98;-10,0;48,8;0,007;42,6;0,42;3,25;34,3;30,1;-;1,69;-;16.9%;20;NEUTRO;35;NEUTRO;['MACD cruzou para positivo', 'Volatilidade alta (ATR 3.3%)'];alta;False;7724500;False
+ALOS3;27,48;0,7;2,24;-3,68;53,5;0,069;56,7;0,45;2,78;22,2;28,0;12.4;1,08;-;8.9%;20;NEUTRO;0;EVITAR;[];alta;False;2286500;False
+ANIM3;2,88;2,49;2,86;-4,64;52,2;0,017;52,3;0,5;5,11;50,0;102,4;5.3;0,44;-;11.3%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 5.1%)'];alta;False;1955200;False
+TOTS3;31,42;1,19;-0,44;-15,65;43,5;0,014;36,1;0,59;3,4;19,2;49,7;21.7;3,33;-;16.7%;20;NEUTRO;35;NEUTRO;['MACD cruzou para positivo', 'Volatilidade alta (ATR 3.4%)'];alta;False;1847500;False
+PLPL3;4,35;2,84;1,64;-13,69;46,1;0,061;50,7;0,58;5,95;8,2;275,2;3.2;0,86;-;27.6%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 6.0%)'];alta;False;1239000;False
+RIAA3;5,25;1,94;0,77;-20,57;39,6;0,057;37,9;0,4;5,26;6,5;120,6;1.7;0,48;-;28.1%;20;NEUTRO;15;EVITAR;['Volatilidade alta (ATR 5.3%)'];alta;False;1072700;False
+KLBN3;2,86;1,06;2,14;-17,1;32,9;0,013;36,5;0,57;3,67;5,1;48,3;286.0;0,35;-;2.9%;20;NEUTRO;55;OBSERVAR;['RSI sobrevendido (33)', 'Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;979900;False
+POMO3;2,91;1,04;-1,02;-17,8;38,1;0,022;35,3;0,45;4,25;3,2;121,7;3.4;0,85;-;24.5%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 4.3%)', 'Small Cap (potencial alto)'];baixa;True;939500;False
+MDNE3;16,06;0,75;-0,62;-21,62;37,7;-0,024;21,4;0,67;5,28;7,1;113,4;2.7;0,68;-;27.8%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 5.3%)', 'Small Cap (potencial alto)'];baixa;True;909500;False
+TAEE11;39,0;1,19;1,69;-5,55;47,4;0,066;47,9;0,54;1,99;9,0;17,3;35.8;1,63;-;20.9%;20;NEUTRO;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;898400;False
+MLAS3;2,13;2,4;0,47;-4,91;47,3;-0,016;33,4;0,47;4,98;82,1;23,5;5.2;0,52;-;10.7%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 5.0%)', 'Small Cap (potencial alto)'];baixa;True;865500;False
+PSSA3;40,99;1,18;2,63;-4,85;43,9;0,202;45,8;0,34;2,41;3,8;32,3;0.0;1,57;-;23.4%;20;NEUTRO;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;805400;False
+TTEN3;11,5;2,68;4,74;-2,62;55,6;0,057;74,4;0,4;3,26;19,7;55,7;9.7;1,1;-;11.7%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.3%)', 'Small Cap (potencial alto)'];baixa;True;576300;False
+DESK3;20,65;1,47;1,72;2,38;78,4;0,012;127,7;1,45;0,93;70,9;1,4;57.4;1,71;-;6.2%;20;NEUTRO;-40;EVITAR;['MACD cruzou para positivo', 'Small Cap (potencial alto)', '⚠️ Movimento extremo já realizado — risco de perseguir preço'];baixa;True;449900;False
+BRBI11;9,52;5,19;5,54;-18,49;42,9;0,096;44,9;0,9;4,34;6,4;119,8;21.6;1,2;-;17.2%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 4.3%)', 'Small Cap (potencial alto)'];baixa;True;395100;False
+SYNE3;2,58;1,18;0,0;-12,54;38,9;0,001;22,7;0,53;4,21;2,8;99,6;64.5;0,55;-;5.1%;20;NEUTRO;45;OBSERVAR;['MACD cruzou para positivo', 'Volatilidade alta (ATR 4.2%)', 'Small Cap (potencial alto)'];baixa;True;352900;False
+TGMA3;31,6;2,53;5,69;-7,3;44,0;0,188;44,9;0,63;3,28;24,9;59,6;7.2;2,01;-;28.8%;20;NEUTRO;25;NEUTRO;['Volatilidade alta (ATR 3.3%)', 'Small Cap (potencial alto)'];baixa;True;235200;False
+MILS3;16,73;0,24;0,72;2,01;69,9;-0,001;106,0;0,17;0,59;39,3;0,0;7.6;1,89;-;27.7%;20;NEUTRO;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;200900;False
+VBBR3;33,68;3,95;5,48;-1,43;57,9;0,117;91,8;1,07;3,39;40,2;22,4;5.6;1,59;-;30.4%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.4%)'];alta;False;12984400;False
+LREN3;8,58;1,54;-4,13;-17,5;38,6;0,028;26,9;0,53;4,38;2,8;82,2;5.8;0,79;-;14.4%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.4%)'];alta;False;11056900;False
+PMAM3;0,11;-8,33;-15,38;-42,11;32,5;0,004;23,3;0,7;21,66;22,2;945,5;0.0;-0,02;-;-;15;EVITAR;45;OBSERVAR;['RSI sobrevendido (32)', 'Volatilidade alta (ATR 21.7%)'];alta;False;9663000;False
+BBDC3;12,9;0,57;2,51;-8,68;50,6;0,113;58,6;0,44;2,79;7,3;49,9;5.5;0,7;-;14.2%;15;EVITAR;0;EVITAR;[];alta;False;6316600;False
+USIM5;4,62;2,9;2,9;-6,85;43,7;0,039;44,4;0,58;4,17;5,5;163,6;4.1;0,27;-;7.1%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.2%)'];alta;False;5756800;False
+SMFT3;20,3;2,58;6,28;2,44;60,0;0,036;89,2;0,74;3,76;51,5;23,1;17.1;2,04;-;12.7%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.8%)'];alta;False;5610200;False
+EQTL3;34,84;1,04;-0,17;-8,85;44,8;0,022;32,1;0,43;2,97;11,8;46,2;57.1;1,62;23.0%;6.5%;15;EVITAR;0;EVITAR;[];alta;False;4121600;False
+ISAE4;26,08;1,68;0,62;-1,42;51,8;0,017;57,8;0,55;2,18;9,8;18,9;6.0;0,77;-;13.2%;15;EVITAR;0;EVITAR;[];alta;False;4014100;False
+AZEV4;0,61;-10,29;-16,44;-6,15;41,6;0,006;26,8;0,84;14,47;8,9;818,0;-;0,65;-;-268.9%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 14.5%)'];alta;False;3581700;False
+BPAC11;55,16;1,1;1,87;-8,48;48,4;0,246;45,2;0,33;3,44;14,9;53,3;89.8;3,29;-;24.4%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.4%)'];alta;False;3503000;False
+KLBN11;14,15;1,8;3,06;-15,87;36,1;0,065;37,6;0,47;3,06;5,0;50,2;21.4;1,75;-;2.9%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;3168600;False
+UGPA3;33,17;3,85;5,13;2,16;59,9;0,253;106,8;0,41;2,92;71,9;19,7;6.6;1,83;-;28.6%;15;EVITAR;0;EVITAR;[];alta;False;3056400;False
+RAPT4;3,72;0,54;3,05;-16,4;40,9;0,022;32,3;0,92;5,2;11,0;123,9;-;0,43;-;-1.2%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 5.2%)'];alta;False;2900500;False
+BRAV3;11,2;2,47;6,67;-16,79;39,4;0,207;44,2;0,56;4,92;10,9;97,7;-;0,43;-;-1.8%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.9%)'];alta;False;2192300;False
+BRSR6;11,79;1,34;6,26;-10,43;48,6;0,124;56,6;0,54;3,26;9,1;55,9;3.5;0,42;-;12.9%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.3%)'];alta;False;2178100;False
+CURY3;26,59;-0,26;0,26;-9,99;50,7;0,196;58,3;0,55;4,15;38,8;48,0;7.0;4,6;-;69.5%;15;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.2%)'];alta;False;2087700;False
+SANB11;27,3;0,0;4,88;-1,3;54,1;0,08;63,0;0,72;2,18;14,9;31,7;13.3;0,8;-;10.2%;15;EVITAR;0;EVITAR;[];alta;False;1716000;False
+SBFG3;3,71;1,09;-3,39;-26,68;34,9;0,085;31,2;0,3;7,17;3,3;310,4;2.7;0,27;-;10.2%;15;EVITAR;45;OBSERVAR;['RSI sobrevendido (35)', 'Volatilidade alta (ATR 7.2%)'];alta;False;1427600;False
+SAPR4;6,57;0,92;0,77;-3,81;47,5;0,004;39,7;0,74;3,01;12,7;40,5;20.5;0,16;-;4.2%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.0%)', 'Small Cap (potencial alto)'];baixa;True;950900;False
+ALUP11;32,58;0,71;-2,6;-5,67;42,7;-0,081;22,6;0,58;2,49;11,7;24,8;7.8;1,11;-;13.2%;15;EVITAR;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;898500;False
+ABCB4;22,51;0,42;3,27;-5,09;51,0;0,093;53,0;1,18;2,26;8,6;26,9;5.6;0,81;-;14.7%;15;EVITAR;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;709600;False
+CSED3;3,18;2,58;-0,62;-16,97;36,5;0,025;20,4;1,49;6,94;5,0;126,4;18.7;0,75;-;4.0%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 6.9%)', 'Small Cap (potencial alto)'];baixa;True;686900;False
+TUPY3;20,86;1,46;1,31;1,07;54,8;-0,132;44,4;0,64;3,74;97,0;7,7;-;1,17;-;-24.9%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;660000;False
+INTB3;16,2;1,95;1,89;-1,82;52,3;-0,051;43,1;0,22;3,72;58,1;23,8;8.5;1,57;-;19.1%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;500100;False
+CAML3;5,28;1,93;0,57;0,17;57,3;-0,005;72,4;0,34;3,77;42,1;32,7;27.8;0,59;-;2.3%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.8%)', 'Small Cap (potencial alto)'];baixa;True;465900;False
+LOGG3;19,19;1,27;-0,52;-12,69;41,4;0,082;36,1;0,58;3,42;4,7;57,1;4.4;0,46;-;10.5%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.4%)', 'Small Cap (potencial alto)'];baixa;True;285200;False
+USIM3;4,44;2,3;2,07;-9,2;42,4;0,034;41,7;0,53;4,14;6,2;146,6;3.9;0,26;-;7.1%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.1%)', 'Small Cap (potencial alto)'];baixa;True;284800;False
+RANI3;7,23;2,12;1,12;-11,61;39,7;-0,01;33,8;0,47;2,35;5,2;33,3;11.5;1,12;-;10.0%;15;EVITAR;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;240500;False
+JALL3;2,13;1,91;5,45;-9,75;47,5;0,011;48,9;0,36;4,57;13,3;78,2;-;0,32;-;-1.4%;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.6%)', 'Small Cap (potencial alto)'];baixa;True;235000;False
+PTBL3;1,17;-4,1;-10,69;-29,52;39,0;0,009;24,8;0,89;9,14;2,6;219,7;-;-0,48;-;-;15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 9.1%)', 'Small Cap (potencial alto)'];baixa;True;218500;False
+MULT3;27,79;0,99;2,57;-5,92;50,3;0,067;47,3;1,24;3,09;25,8;39,0;8.9;1,95;-;23.8%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;5409100;False
+KLBN4;2,84;1,79;2,9;-15,48;36,8;0,012;38,1;0,54;3,07;5,2;48,2;284.0;0,35;-;2.9%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;5322900;False
+RDOR3;36,73;0,3;1,6;-6,7;50,3;0,005;43,5;0,53;2,81;20,6;26,2;17.3;3,74;-;18.5%;10;EVITAR;20;NEUTRO;['MACD cruzou para positivo'];alta;False;3257600;False
+CYRE3;20,05;1,42;0,55;-10,29;46,6;0,097;39,7;0,59;4,47;23,3;79,1;5.3;0,75;-;18.8%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.5%)'];alta;False;2875300;False
+JHSF3;9,68;0,1;2,0;-11,44;45,2;0,032;38,1;0,6;3,72;34,3;50,1;3.0;0,96;-;29.1%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.7%)'];alta;False;1918900;False
+MBRF3;18,54;2,32;-2,01;1,2;54,0;-0,001;63,9;0,38;3,74;28,0;23,0;56.2;2,23;-;1.4%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.7%)'];alta;False;1895100;False
+GMAT3;4,23;1,44;-0,94;-6,83;50,4;0,012;48,9;0,41;3,96;25,5;41,6;8.8;0,85;-;9.2%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.0%)'];alta;False;1744100;False
+SLCE3;17,21;0,88;-0,06;2,81;49,3;-0,036;43,8;0,96;2,79;36,8;13,2;22.1;1,53;-;10.4%;10;EVITAR;0;EVITAR;[];alta;False;1636300;False
+TEND3;16,1;1,13;1,9;-13,72;47,2;0,338;58,7;0,31;5,87;14,0;131,3;3.8;1,29;-;36.4%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 5.9%)'];alta;False;1493500;False
+ITUB3;44,53;0,13;4,51;-4,28;52,3;0,297;59,8;0,66;2,28;27,1;24,4;10.5;2,14;-;21.0%;10;EVITAR;0;EVITAR;[];alta;False;1227700;False
+PASS3;21,74;0,65;3,08;-8,27;46,1;-0,109;33,0;0,42;3,72;22,6;56,3;11.6;2,36;-;18.3%;10;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.7%)'];alta;False;1038300;False
+SEER3;11,87;1,71;2,33;-1,82;50,3;0,072;49,2;0,77;4,76;35,9;56,7;5.2;1,01;-;20.7%;10;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.8%)', 'Small Cap (potencial alto)'];baixa;True;462900;False
+PETR4;42,11;1,15;6,53;5,91;58,5;0,623;105,3;0,93;2,64;60,7;34,0;3.8;1,08;-;30.2%;5;EVITAR;0;EVITAR;[];alta;False;48425000;False
+VAMO3;2,75;4,03;11,07;-11,01;51,6;0,047;60,8;1,33;6,29;34,9;135,9;7.4;0,97;-;13.7%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 6.3%)'];alta;False;31589100;False
+COGN3;1,71;1,79;-1,72;-12,76;44,3;0,002;27,6;0,62;5,06;24,8;176,4;6.8;0,25;-;3.3%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 5.1%)'];alta;False;25811600;False
+GFSA3;0,21;5,0;5,0;0,0;51,2;0,003;77,1;9,28;11,56;16,7;2504,8;-;0,0;-;-34.7%;5;EVITAR;55;OBSERVAR;['Volatilidade alta (ATR 11.6%)', '🔥 ALERTA SPIKE: Volume Anômalo (9.3x) e Rompimento Iminente'];alta;False;19673200;True
+CSNA3;3,2;1,91;15,52;-17,74;46,9;0,091;55,5;0,79;7,44;30,1;253,7;-;0,39;-;-21.3%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 7.4%)'];alta;False;17229000;False
+HAPV3;5,25;6,71;-6,75;-26,57;40,9;-0,142;22,1;0,78;8,99;32,9;217,7;-;0,05;-;-0.3%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 9.0%)'];alta;False;8942700;False
+PCAR3;4,2;0,24;3,96;16,34;63,1;-0,024;84,0;0,75;6,65;200,0;5,7;-;-6,44;-;-192.1%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 6.7%)'];alta;False;7574000;False
+CPLE3;15,18;1,07;2,02;-4,72;51,2;0,026;50,8;0,42;2,26;30,7;16,5;12.9;1,82;-;13.8%;5;EVITAR;0;EVITAR;[];alta;False;7179500;False
+ONCO3;0,45;-2,17;2,27;-31,82;39,9;0,017;43,3;0,6;14,89;36,4;582,2;-;30,0;-;-273.5%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 14.9%)'];alta;False;6422100;False
+PETR3;47,57;1,26;6,43;5,34;57,5;0,689;103,5;0,65;2,69;70,8;32,7;4.3;1,21;-;30.2%;5;EVITAR;0;EVITAR;[];alta;False;6117400;False
+ENEV3;26,66;0,15;-0,74;-9,26;40,8;-0,085;22,8;0,64;2,62;50,6;21,5;26.9;2,47;-;6.8%;5;EVITAR;0;EVITAR;[];alta;False;5086800;False
+SIMH3;5,6;3,13;6,46;-29,74;43,4;0,062;37,2;0,67;8,24;21,0;211,3;25.5;0,55;-;4.8%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 8.2%)'];alta;False;3621200;False
+ECOR3;6,92;1,76;3,28;-10,36;50,4;0,051;48,5;0,43;5,71;45,7;114,9;8.8;1,06;-;10.7%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 5.7%)'];alta;False;3615500;False
+BMGB4;4,9;0,2;1,87;-6,13;48,0;0,057;59,0;1,19;3,36;12,2;46,0;4.9;0,72;-;13.8%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.4%)'];alta;False;3204600;False
+EMBJ3;114,51;0,49;2,7;12,49;59,9;-0,018;84,5;0,63;2,85;69,4;1,8;39.4;4,5;-;10.3%;5;EVITAR;0;EVITAR;[];alta;False;3059000;False
+AUAU3;4,83;1,05;4,23;7,13;66,6;0,038;96,1;0,49;3,88;79,0;7,3;-;1,27;-;10.2%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.9%)'];alta;False;2065400;False
+VIVT3;35,78;0,19;1,98;2,86;62,3;0,006;89,9;0,37;2,03;25,9;13,0;16.0;1,71;-;10.6%;5;EVITAR;0;EVITAR;[];alta;False;1698100;False
+WIZC3;5,74;1,41;9,71;8,33;59,9;0,051;91,3;1,13;3,44;23,3;45,3;4.7;1,15;-;23.7%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.4%)'];alta;False;1479400;False
+HYPE3;22,11;1,48;-1,55;-8,25;44,4;-0,084;25,9;0,52;3,06;15,3;34,1;8.2;1,05;-;13.4%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;1293800;False
+IGTI11;22,84;0,79;0,44;-8,09;45,7;0,064;38,0;0,43;3,03;23,5;46,3;140.1;1,26;-;19.0%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.0%)'];alta;False;1147900;False
+HBRE3;1,46;3,55;-0,68;14,06;46,1;0,028;59,1;0,72;6,5;28,1;193,5;4.1;0,09;-;4.2%;5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 6.5%)'];alta;False;1012800;False
+DASA3;2,79;0,0;-5,1;-28,28;35,9;-0,019;26,5;0,84;7,24;39,5;107,5;-;0,5;-;-10.7%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 7.2%)', 'Small Cap (potencial alto)'];baixa;True;846600;False
+CASH3;3,53;-0,84;1,15;-7,59;42,4;0,028;39,4;0,42;4,87;10,0;70,0;-;0,73;-;-0.3%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.9%)', 'Small Cap (potencial alto)'];baixa;True;735000;False
+RECV3;10,09;-0,2;6,89;-4,27;51,8;0,109;64,0;0,42;3,5;14,4;36,7;4.8;0,67;-;13.6%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.5%)', 'Small Cap (potencial alto)'];baixa;True;670200;False
+ARML3;3,98;-1,0;-3,86;-18,78;40,6;-0,054;20,0;0,71;6,87;49,6;81,7;22.1;0,93;-;6.4%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 6.9%)', 'Small Cap (potencial alto)'];baixa;True;521700;False
+PINE4;11,35;0,44;2,34;-3,49;54,7;0,167;71,2;0,44;4,37;19,0;56,0;4.2;1,6;-;42.0%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.4%)', 'Small Cap (potencial alto)'];baixa;True;398900;False
+MELK3;2,15;0,0;2,38;-6,11;46,0;0,018;38,0;0,72;4,63;10,3;86,4;3.8;0,4;-;11.6%;5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.6%)', 'Small Cap (potencial alto)'];baixa;True;321400;False
+FRAS3;19,78;0,41;1,33;-1,34;45,0;0,14;75,3;0,6;2,72;6,2;48,9;18.7;2,19;-;11.9%;5;EVITAR;10;EVITAR;['Small Cap (potencial alto)'];baixa;True;216100;False
+ABEV3;15,03;0,0;1,01;-4,99;44,0;-0,03;31,2;0,45;1,83;16,7;10,0;15.3;2,55;-;17.7%;0;EVITAR;0;EVITAR;[];alta;False;17260300;False
+CMIN3;4,91;2,72;0,2;-5,76;49,4;-0,007;44,4;0,83;4,09;20,3;44,0;21.3;3,96;-;15.3%;0;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.1%)'];alta;False;3873000;False
+WEGE3;47,29;0,32;0,14;-5,0;43,8;-0,024;35,2;0,42;2,46;15,2;14,3;31.7;9,94;-;29.9%;0;EVITAR;0;EVITAR;[];alta;False;3331500;False
+RADL3;16,04;1,65;0,38;-4,98;49,0;0,001;37,3;0,3;4,25;20,0;67,4;20.6;3,71;-;19.7%;0;EVITAR;15;EVITAR;['Volatilidade alta (ATR 4.2%)'];alta;False;3098400;False
+BBSE3;37,52;1,82;4,66;0,48;58,3;0,354;95,9;0,57;2,14;22,9;18,2;7.9;5,4;-;69.7%;0;EVITAR;0;EVITAR;[];alta;False;2963200;False
+ORVR3;17,94;1,01;-4,52;-8,7;44,3;-0,087;23,7;0,34;3,55;28,1;23,4;128.1;2,02;-;3.2%;0;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.6%)', 'Small Cap (potencial alto)'];baixa;True;888300;False
+VTRU3;13,97;2,12;2,87;-7,36;51,4;0,041;51,0;0,65;4,15;31,4;44,4;1.8;0,51;-;31.4%;0;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.1%)', 'Small Cap (potencial alto)'];baixa;True;526600;False
+BMOB3;26,19;1,28;2,42;-4,65;51,4;-0,01;50,5;0,69;3,37;29,1;30,4;13.9;2,25;-;16.5%;0;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.4%)', 'Small Cap (potencial alto)'];baixa;True;349100;False
+LAVV3;8,43;1,44;1,57;-6,02;46,9;0,05;36,7;0,33;4,76;15,6;125,1;4.5;1,07;-;23.2%;0;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.8%)', 'Small Cap (potencial alto)'];baixa;True;342100;False
+CSAN3;3,24;3,85;0,93;-15,84;47,4;-0,013;37,4;0,51;6,09;50,0;113,0;-;2,47;-;-22.3%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 6.1%)'];alta;False;16629100;False
+MOVI3;5,5;0,0;3,99;-18,27;46,2;0,15;51,8;0,67;8,27;15,9;231,0;4.0;0,56;-;14.7%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 8.3%)'];alta;False;10013100;False
+PGMN3;2,37;2,16;-0,92;-11,39;44,3;0,014;25,3;0,7;6,27;17,0;193,5;4.7;0,49;-;10.9%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 6.3%)'];alta;False;7011200;False
+GGBR4;25,54;2,45;5,06;-1,35;57,9;0,091;71,7;0,57;2,94;56,9;11,0;18.4;0,92;-;5.0%;-5;EVITAR;0;EVITAR;[];alta;False;5237000;False
+FLRY3;21,69;0,28;-0,64;-9,5;46,6;-0,012;35,3;0,49;3,1;57,1;30,3;15.2;2,15;-;14.0%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;2120500;False
+ENGI11;49,38;0,59;-1,5;-10,41;43,6;-0,099;29,4;0,52;3,09;26,6;39,8;35.8;0,95;-;10.7%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.1%)'];alta;False;2064500;False
+LJQQ3;1,04;0,0;-2,8;-29,73;42,6;0,01;35,5;0,3;8,6;25,3;212,5;-;0,88;-;-58.4%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 8.6%)'];alta;False;1399700;False
+AURE3;11,85;0,85;-0,25;-9,95;46,7;0,017;40,9;0,48;3,24;22,9;38,1;-;1,07;-;-3.6%;-5;EVITAR;15;EVITAR;['Volatilidade alta (ATR 3.2%)'];alta;False;1313300;False
+QUAL3;1,67;3,09;-3,47;-17,33;45,6;-0,013;31,7;0,34;5,99;34,7;57,3;-;0,36;-;-1.9%;-5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 6.0%)', 'Small Cap (potencial alto)'];baixa;True;965800;False
+SMTO3;16,81;2,88;4,6;2,75;52,0;0,245;86,7;0,69;3,7;22,3;30,3;8.1;0,74;-;9.6%;-5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;784100;False
+JSLG3;5,96;4,75;10,16;-9,77;51,7;0,065;59,3;0,95;5,93;35,3;102,7;-;1,41;-;-6.4%;-5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 5.9%)', 'Small Cap (potencial alto)'];baixa;True;782500;False
+POSI3;3,32;-0,3;0,61;-5,95;47,5;0,01;41,3;0,77;4,81;16,5;56,9;23.7;0,3;-;1.2%;-5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.8%)', 'Small Cap (potencial alto)'];baixa;True;521800;False
+HBOR3;1,15;3,6;-0,86;15,0;46,7;0,025;60,7;0,87;8,0;32,2;196,4;38.3;0,11;-;2.0%;-5;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 8.0%)', 'Small Cap (potencial alto)'];baixa;True;311200;False
+SAPR11;33,92;0,8;-0,06;-5,33;47,4;-0,007;36,7;0,33;3,17;15,8;43,6;41.9;0,83;-;4.2%;-10;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.2%)', 'Small Cap (potencial alto)'];baixa;True;549100;False
+HBSA3;3,43;0,59;4,26;-7,3;50,4;-0,003;42,7;0,67;4,57;18,7;28,0;-;2,15;-;1.6%;-15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 4.6%)', 'Small Cap (potencial alto)'];baixa;True;826100;False
+MTRE3;3,15;0,64;1,61;-7,63;50,2;-0,0;44,0;0,71;3,68;18,0;29,6;4.6;0,32;-;10.7%;-15;EVITAR;25;NEUTRO;['Volatilidade alta (ATR 3.7%)', 'Small Cap (potencial alto)'];baixa;True;480900;False
